@@ -33,8 +33,7 @@ http://ai2.appinventor.mit.edu
 2. If you have an Android phone, you can set it up to use as your test platform for the app you create:<BR>
 http://appinventor.mit.edu/explore/ai2/setup
 <BR> By installing and running AI Companion from the play store. 
-
-Otherwise, check to make sure the "Emulator" called "aiStarter" is installed. If you don't see them, ask an assistant. If they are not installed staff will need to get them from:<BR>
+<BR><BR>Otherwise, check to make sure the "Emulator" called "aiStarter" is installed. If you don't see them, ask an assistant. If they are not installed staff will need to get them from:<BR>
 http://appinventor.mit.edu/explore/ai2/setup-emulator.html
 <BR>Start the emulator by double clicking "aiStarter". It should start minimized, but if you open it, you should see a black window with white letters and something about pressing control-C (don't). 
 
@@ -44,4 +43,4 @@ http://www.appinventor.org/content/CourseInABox/Intro/Setup
 http://www.appinventor.org/content/CourseInABox/Intro/IHaveADream
 <BR> You will be listening to videos, so please wear the headsets or if that isn't possible, keep the volume as low as you can to avoid disturbing your neighbors.
 
-When you are ready to try your app, click Connect / AI Companion if you have an Android phone and are running the app from the play store, and click Connect / Emulator if you are using aiStarter on your PC. 
+When you are ready to try your app, click Connect / AI Companion if you have an Android phone and are running the app from the play store, and click Connect / Emulator if you are using aiStarter on your PC. Once you are connected, any changes you make to your program should automatically be updated on your phone or in the Emulator automatically. 
