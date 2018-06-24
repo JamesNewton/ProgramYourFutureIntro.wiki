@@ -20,11 +20,25 @@ https://github.com
 
 4. Create your own repo and start making notes in the Wiki. For help on using the Wiki, read:<BR>
 https://help.github.com/articles/about-github-wikis/
+<BR>You should create more than one page, and be able to link from one to the other. 
 
 For more info on using GitHub read the [help pages](https://help.github.com/) or look over this "quickstart":<BR>
 http://techref.massmind.org/Techref/method/github.htm
 
 As time allows, we will do introductions, talk about our goals and hopes and fears, etc...
+
+Computer programming is stunningly frustrating and difficult. However each success is a rush and if you get into it, the joy is more than the pain. 
+
+Success requires failure: _FAIL, FIRST, FAST, FIX_
+
+_(thanks to lundynm for this list)_
+1. fail - fail to learn from your mistakes
+2. first - do the hardest thing first
+3. fast - fail fast and get it over with
+4. fix - find out why you failed and fix it
+
+rhartanto234 made these notes:
+> Failure is inevitable, but it helps you grow. The point is that you control when and how you fail, and preferable not for a long time. Fail, first, fast, fix, means that when you fail, you fail near the beginning by tackling the hardest problems first. Fast means that you get over the failure, quick and do not get stuck in it whether it's by searching it up or reaching out to friends. Fix is for learning to solve it and get onto the next failure.
 
 ## Block 2
 1. Sign up for App Inventor.<BR>
