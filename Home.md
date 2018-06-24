@@ -1,4 +1,5 @@
 Welcome to the Program Your Future Intro wiki!
+[Day 1](Day-1)
 
 # Day 1:
 ## Block 1:
