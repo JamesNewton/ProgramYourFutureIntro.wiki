@@ -3,7 +3,9 @@ Welcome to the Program Your Future Intro wiki!
 # Day 1:
 ## Block 1:
 
-Your instructor is "Mr. Newton". To start, he will explain the goal of this class, the opportunities of this program, and what is expected of you. After that, please do the following:
+Your instructor is "Mr. Newton". We are lucky to have several assistants, who will be watching for you to raise your hand if you have a question or problem. 
+
+To start, Mr. Newton will explain the goal of this class, the opportunities of this program, and what is expected of you. After that, please do the following:
 
 1. Because AppInventor requires it, if you don't have a gmail account, create one:<BR>
 https://accounts.google.com/SignUp?hl=en-GB
@@ -30,6 +32,16 @@ http://ai2.appinventor.mit.edu
 
 2. If you have an Android phone, you can set it up to use as your test platform for the app you create:<BR>
 http://appinventor.mit.edu/explore/ai2/setup
+<BR> By installing and running AI Companion from the play store. 
 
-3. Check to make sure the AI App Inventor Tools and aiStarter are installed. 
-http://www.appinventor.org/content/CourseInABox/Intro
+Otherwise, check to make sure the "Emulator" called "aiStarter" is installed. If you don't see them, ask an assistant. If they are not installed staff will need to get them from:<BR>
+http://appinventor.mit.edu/explore/ai2/setup-emulator.html
+<BR>Start the emulator by double clicking "aiStarter". It should start minimized, but if you open it, you should see a black window with white letters and something about pressing control-C (don't). 
+
+4. Start at this link to learn how to get setup:<BR>
+http://www.appinventor.org/content/CourseInABox/Intro/Setup
+<BR>(Remember that the "Emulator", called aiStarter is available on your computer if you don't have an Android device) then the first lesson at this link:<BR>
+http://www.appinventor.org/content/CourseInABox/Intro/IHaveADream
+<BR> You will be listening to videos, so please wear the headsets or if that isn't possible, keep the volume as low as you can to avoid disturbing your neighbors.
+
+When you are ready to try your app, click Connect / AI Companion if you have an Android phone and are running the app from the play store, and click Connect / Emulator if you are using aiStarter on your PC. 
