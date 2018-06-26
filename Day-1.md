@@ -28,7 +28,7 @@ Computer programming is stunningly frustrating and difficult. However each succe
 
 Success requires failure: _FAIL, FIRST, FAST, FIX_
 
-_(thanks to lundynm for this list)_
+_(thanks to Alex aka lundynm for this list)_
 1. fail - fail to learn from your mistakes
 2. first - do the hardest thing first
 3. fast - fail fast and get it over with
