@@ -29,7 +29,9 @@ http://www.appinventor.org/content/CourseInABox/drawAnimate/PaintPot
 
 Note: There are SEVEN videos (scroll down a bit to see the list) so as fast as you get one done, go on to the next.
 
-If you get bored with this, or it's something you have done before, try changing the app in small ways to make it better / different / more to your liking. If this is new or confusing, just follow the instructions this first time, but then try to find time to come back later and do it again, introducing your own changes. Post a link to your version of the application when you have it done.
+Don't worry too much about the background image for the canvas, you can skip that. Note that he often starts with code that does NOT actually do what he wants (failing fast) and then corrects it (fixes). He also starts with the most complex part of the project, the canvas, instead of starting with the simple things like buttons (failing first). 
+
+If you get bored with this, or it's something you have done before, try changing the app in small ways to make it better / different / more to your liking. If this is new or confusing, just follow the instructions this first time, but then try to find time to come back later and do it again, introducing your own changes. For example, change the colors, add more colors, change the text on the buttons (I thought "Camera" was a better name then "Take a Picture") 
 
 When you are done, save the project and add it to your github repo. Use the "Project" menu in App Inventor, and select "Export selected project (.aia) to my computer" then in your github repo (see [Day-1 Block 1](Day-1) if you haven't set that up) select "Upload files" from the "code" tab and drag in or "choose your files" 
 
@@ -40,4 +42,6 @@ Hurry!
 ### Pong
 Pong was the first video game. Ever. 
 
+Let's talk a little about ideas for applications that could solve a problem in the world. 
 
+## Block 4
