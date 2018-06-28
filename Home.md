@@ -1,11 +1,30 @@
 Welcome to the Program Your Future Intro wiki!
 
-[Day 1](Day-1) _(moved to a sub page, click the link to review)_
+[Day 1, Blocks 1 and 2](Day-1) _(were moved to a sub page, click the link to review)_
 
 # Day 2
 ## Block 3 "Drawing and Animated Games"
-In this block, you can learn to make drawings on the _Canvas_ and use variables, randomness, and a bit of math with the _Clock_ and _ImageSprite_ to do animation. This is a simple demo, but the methods in it are used in almost every game and in movie CGI.
+In this block, you can learn to make drawings on the _Canvas_ and use variables, randomness, and a bit of math with the _Clock_ and _ImageSprite_ to do animation. These are simple programs, but the methods in it are used in almost every game and in movie CGI. There are several programs in this block, so you will need to move quickly to finish on time. Remember you can come back Wednesday at 4pm and work on this more, or work from your home if you have access to a computer there.
 
-You already saw in the last lesson how the properties of the onscreen (and off screen) elements show up on the right and change the way the elements look and act. Those settings change the _initial_ properties, but we can also change properties in the program, and we can do that at any time. Properties can be _dynamic_ and we can change them with the green "set" property blocks, and read their current value with the blue "get" property blocks. 
+You already saw in the last lesson how the properties of the onscreen (and off screen) elements show up on the right and change the way the elements look and act. Those settings change the _initial_ properties, but we can also change properties in the program, and we can do that at any time. Properties can be _dynamic_ and we can change them with the "set" property blocks, and read their current value with the "get" property blocks. For more on this, see:
+http://www.appinventor.org/content/CourseInABox/drawAnimate/rememberThings
+
+Variables: Boxes with a label and stuff in them. Different sized boxes hold different things. Number size boxes hold numbers. Text size boxes hold text. Object boxes can hold more boxes. In the block programming language, variables are sort of "one size fits all" but most languages want to know what size box you need in advance, so just keep that in mind. The _Name_ of the variable is the label on the box. The value of the variable is the contents, and we can _set_ or _get_ those contents. For more on this, see:
+http://www.appinventor.org/content/CourseInABox/drawAnimate/VariableNugget
+
+Canvas: In web or iOS or Android dev, you put graphics, like lines, boxes, pictures, etc... on the screen with the _canvas_. If you remember graphing in math class, with X and Y values, the canvas is in the 4th quadrant but Y values are positive. That's just another way of saying that the upper left corner is 0, 0 and bigger numbers move you right and down. The "X" number sets how far left or right you are, and the "Y" sets how far up or down you are. If X is 1 and Y is 1, you are in the upper right corner. If X is 10 and Y is 1, you are on the same line, but over to the right. If X is 1 and Y is 10, you have moved down the left edge.
+
+When you first add a Canvas element to your app, it will be tiny. You need to remember to tell it to "Fill parent" meaning that it will take on the same size as the screen. For more on the Canvas, see:
+http://www.appinventor.org/content/CourseInABox/drawAnimate/CanvasComponent
+
+### Paint Pot
+First we will make a drawing program. Think about what the program needs to know to draw where the user touches. It needs to know where the user is touching, right? And what color the user wants to draw with. How big a line should be drawn. Some of this we have already done, like adding a button and doing something when it's clicked. We can add one button for each color and change the canvas color when it's clicked. Another common control is a slider, and we can add one to set the size. Canvas provides us with _Touched_ and _Dragged_ events which give us info about where the user touched the screen or where they drag their finger over the screen. For more on this, and a cool "take a picture" feature, see:
+http://www.appinventor.org/content/CourseInABox/drawAnimate/paintpottext
+
+Open up app inventor in one tab:<BR>
+http://ai2.appinventor.mit.edu
+<BR>and then open the video set in another and start following the instructions. <BR>
+http://www.appinventor.org/content/CourseInABox/drawAnimate/PaintPot
+<BR>Raise your hand and wait for an assistant if you have questions or problems. Remember: The first time you start the Emulator, it takes _forever_! Just be patient, and then keep it open, it will update quickly and automatically as you change your program.
 
 
