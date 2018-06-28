@@ -14,7 +14,7 @@ http://www.appinventor.org/content/CourseInABox/drawAnimate/VariableNugget
 
 Canvas: In web or iOS or Android dev, you put graphics, like lines, boxes, pictures, etc... on the screen with the _canvas_. If you remember graphing in math class, with X and Y values, the canvas is in the 4th quadrant but Y values are positive. That's just another way of saying that the upper left corner is 0, 0 and bigger numbers move you right and down. The "X" number sets how far left or right you are, and the "Y" sets how far up or down you are. If X is 1 and Y is 1, you are in the upper right corner. If X is 10 and Y is 1, you are on the same line, but over to the right. If X is 1 and Y is 10, you have moved down the left edge.
 
-When you first add a Canvas element to your app, it will be tiny. You need to remember to tell it to "Fill parent" meaning that it will take on the same size as the screen. For more on the Canvas, see:
+When you first add a Canvas element to your app, it will be tiny. You need to remember to tell it what size to be. You can set it to "Fill parent" meaning that it will take on the same size as the screen, or you can set a specific size in pixels or percentage of the parent. For more on the Canvas, see:
 http://www.appinventor.org/content/CourseInABox/drawAnimate/CanvasComponent
 
 ### Paint Pot
@@ -26,5 +26,18 @@ http://ai2.appinventor.mit.edu
 <BR>and then open the video set in another and start following the instructions. <BR>
 http://www.appinventor.org/content/CourseInABox/drawAnimate/PaintPot
 <BR>Raise your hand and wait for an assistant if you have questions or problems. Remember: The first time you start the Emulator, it takes _forever_! Just be patient, and then keep it open, it will update quickly and automatically as you change your program.
+
+Note: There are SEVEN videos (scroll down a bit to see the list) so as fast as you get one done, go on to the next.
+
+If you get bored with this, or it's something you have done before, try changing the app in small ways to make it better / different / more to your liking. If this is new or confusing, just follow the instructions this first time, but then try to find time to come back later and do it again, introducing your own changes. Post a link to your version of the application when you have it done.
+
+When you are done, save the project and add it to your github repo. Use the "Project" menu in App Inventor, and select "Export selected project (.aia) to my computer" then in your github repo (see [Day-1 Block 1](Day-1) if you haven't set that up) select "Upload files" from the "code" tab and drag in or "choose your files" 
+
+Hurry!
+
+### Mole Mash
+
+### Pong
+Pong was the first video game. Ever. 
 
 
