@@ -29,7 +29,11 @@ http://www.appinventor.org/content/CourseInABox/drawAnimate/PaintPot
 
 Note: There are SEVEN videos (scroll down a bit to see the list) so as fast as you get one done, go on to the next.
 
-Don't worry too much about the background image for the canvas, you can skip that. Note that he often starts with code that does NOT actually do what he wants (failing fast) and then corrects it (fixes). He also starts with the most complex part of the project, the canvas, instead of starting with the simple things like buttons (failing first). 
+Don't worry too much about the background image for the canvas, you can skip that. 
+
+Also, the camera may not work on the emulated phone. Instead of a _Camera_ element, try adding the _ImagePicker_. <font color="white">The ImagePicker.image is the picture to put on the ImagePicker button. The ImagePicker.Selection is the image you picked with it. </font>
+
+Note that he often starts with code that does NOT actually do what he wants (failing fast) and then corrects it (fixes). He also starts with the most complex part of the project, the canvas, instead of starting with the simple things like buttons (failing first). 
 
 If you get bored with this, or it's something you have done before, try changing the app in small ways to make it better / different / more to your liking. If this is new or confusing, just follow the instructions this first time, but then try to find time to come back later and do it again, introducing your own changes. For example, change the colors, add more colors, change the text on the buttons (I thought "Camera" was a better name then "Take a Picture") 
 
