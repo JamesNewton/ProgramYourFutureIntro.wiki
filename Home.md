@@ -83,6 +83,10 @@ http://www.appinventor.org/content/CourseInABox/drawAnimate/HowAnimationWorks
 
 All gamers know about FPS. Frames Per Second are the TimerInterval divided _into_ 1. So FPS = 1 / TimerInterval. (Keep in mind TimerInterval is in milliseconds). What happens in a game when the FPS is too high for the computer?
 
+The critical idea in this tutorial, introduced in video 5, is that procedures can be passed _parameters_. 
+
+Another really good idea is comments, which is pointed out in video 6. Try to think about the things that don't make sense and you had to look up. Then comment those things. Because the you you are now, is not the you you will be when you are older and you look at your code again. 
+
 Download the starter from<BR>
 http://www.appinventor.org/starterApps/PongStarter.aia
 <BR>And import the project. 
