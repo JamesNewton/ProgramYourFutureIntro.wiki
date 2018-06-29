@@ -1,5 +1,5 @@
 
-## Block 1:
+## Block 1: Introduction, accounts, goals. 1pm to 2:30
 
 Your instructor is "Mr. Newton". We are lucky to have several assistants, who will be watching for you to raise your hand if you have a question or problem. 
 
@@ -40,7 +40,10 @@ _(thanks to Alex aka lundynm for this list)_
 rhartanto234 made these notes:
 > Failure is inevitable, but it helps you grow. The point is that you control when and how you fail, and preferable not for a long time. Fail, first, fast, fix, means that when you fail, you fail near the beginning by tackling the hardest problems first. Fast means that you get over the failure, quick and do not get stuck in it whether it's by searching it up or reaching out to friends. Fix is for learning to solve it and get onto the next failure.
 
-## Block 2
+## Break and snacks 2:30 to 3pm
+Thank you to the Library staff for snacks and all their support.
+
+## Block 2: App Inventor 3 to 4:30
 1. Sign up for App Inventor.<BR>
 http://ai2.appinventor.mit.edu
 <BR>using your email account.
