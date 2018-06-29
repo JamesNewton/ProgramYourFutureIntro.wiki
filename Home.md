@@ -29,9 +29,9 @@ http://www.appinventor.org/content/CourseInABox/drawAnimate/PaintPot
 
 Note: There are SEVEN videos (scroll down a bit to see the list) so as fast as you get one done, go on to the next.
 
-Don't worry too much about the background image for the canvas, you can skip that. 
+Don't worry too much about the background image for the canvas, you can skip that. Or you can try uploading a picture. 
 
-Also, the camera may not work on the emulated phone. Instead of a _Camera_ element, try adding the _ImagePicker_. <font color="white">The ImagePicker.image is the picture to put on the ImagePicker button. The ImagePicker.Selection is the image you picked with it. </font>
+Also, the camera may not work on the emulated phone. Instead of a _Camera_ element, try adding the _ImagePicker_. <FONT COLOR="WHITE">The ImagePicker.image is the picture to put on the ImagePicker button. The ImagePicker.Selection is the image you picked with it. </FONT>
 
 Note that he often starts with code that does NOT actually do what he wants (failing fast) and then corrects it (fixes). He also starts with the most complex part of the project, the canvas, instead of starting with the simple things like buttons (failing first). 
 
@@ -39,9 +39,20 @@ If you get bored with this, or it's something you have done before, try changing
 
 When you are done, save the project and add it to your github repo. Use the "Project" menu in App Inventor, and select "Export selected project (.aia) to my computer" then in your github repo (see [Day-1 Block 1](Day-1) if you haven't set that up) select "Upload files" from the "code" tab and drag in or "choose your files" 
 
-Hurry!
+Hurry! When you are done, do the ["quiz"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2)
 
 ### Mole Mash
+This is our first Video Game. It starts out pretty lame, but gets to be more fun as you go, especially if you customize it. But there are a couple of ideas we need first. 
+
+Often we need to increment (make a variable value bigger) or decrement (smaller) a variable or property. It's easy, just set the content of the variable to it's current value plus (or minus) the amount you want it to grow or shrink by. E.g. `box.setValue(math(box.getvalue, add, number(1)))` would increment box. For more on this, see:<BR>
+http://www.appinventor.org/content/CourseInABox/drawAnimate/IncrementingNugget
+
+The _Clock_ object has a property called _TimerInterval_ and an event called _Timer_. The Clock.Timer event gets done every Clock.TimerInterval milliseconds. Milliseconds are thousands of a second, so a TimerInterval of 1000 makes the Timer event happen once a second. For more on this, see:<BR>
+http://www.appinventor.org/content/CourseInABox/drawAnimate/timerevent
+
+
+
+
 
 ### Pong
 Pong was the first video game. Ever. 
