@@ -5,8 +5,7 @@ Welcome to the Program Your Future Intro wiki!
 # Day 2
 ## Block 3 "Drawing and Animated Games" 1pm to 2:30pm
 
-WOW DO WE HAVE A LOT TO DO TODAY! 
-But let's take a little time talk a little about ideas for applications that could solve a problem in the world. And then we will dive into the lessons.
+Let's take a little time talk a little about ideas for applications that could solve a problem in the world. And then we will dive into the lessons.
 
 In this block, you can learn to make drawings on the _Canvas_ and use variables, randomness, and a bit of math with the _Clock_ and _ImageSprite_ to do animation. These are simple programs, but the methods in it are used in almost every game and in movie CGI. There are several programs in this block, so you will need to move quickly to finish on time. Remember you can come back Wednesday at 4pm and work on this more, or work from your home if you have access to a computer there.
 
@@ -43,8 +42,12 @@ If you get bored with this, or it's something you have done before, try changing
 
 When you are done, save the project and add it to your github repo. Use the "Project" menu in App Inventor, and select "Export selected project (.aia) to my computer" then in your github repo (see [Day-1 Block 1](Day-1) if you haven't set that up) select "Upload files" from the "code" tab and drag in or "choose your files" 
 
-Hurry! When you are done, do the ["quiz"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2). Remember to take notes in your Wiki on GitHub to remember important ideas in your own words. 
+When you are done, do the ["quiz"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2). Remember to take notes in your Wiki on GitHub to remember important ideas in your own words. 
 
+
+
+## Break: 2:30 to 3pm
+## Block 4: 3 to 4:30pm
 ### Mole Mash
 This is our first Video Game. It starts out pretty lame, but gets to be more fun as you go, especially if you customize it. But there are a couple of ideas we need first. 
 
@@ -71,6 +74,9 @@ There are a LOT of opportunities to make this game better. As the score increase
 
 Take ["Quiz 2"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2) to review what you learned. Remember to take notes in your Wiki on GitHub to remember important ideas in your own words. 
 
+## EXTRA CREDIT
+Not required, but excellent homework if you have time.
+
 ### Pong
 Pong was the first coin operated video game. And it didn't even have a computer in it. When the builder, Nolan Bushnell, got a call that it was busted, he was upset until he realized the problem was the coin box had filled up overnight. There is money in video games... far more than in movies. [18.4 BILLION last year](https://www.statista.com/topics/868/video-games/)
 
@@ -96,6 +102,3 @@ http://www.appinventor.org/content/CourseInABox/drawAnimate/PongTutorial
 <BR>Hurry, there are EIGHT!
 
 Take ["Quiz 3"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2) and remember to take notes about things you feel are important in your github wiki. 
-
-## Break: 2:30 to 3pm
-## Block 4
