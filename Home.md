@@ -3,7 +3,11 @@ Welcome to the Program Your Future Intro wiki!
 [Day 1, Blocks 1 and 2](Day-1) _(were moved to a sub page, click the link to review)_
 
 # Day 2
-## Block 3 "Drawing and Animated Games"
+## Block 3 "Drawing and Animated Games" 1pm to 2:30pm
+
+WOW DO WE HAVE A LOT TO DO TODAY! 
+But let's take a little time talk a little about ideas for applications that could solve a problem in the world. And then we will dive into the lessons.
+
 In this block, you can learn to make drawings on the _Canvas_ and use variables, randomness, and a bit of math with the _Clock_ and _ImageSprite_ to do animation. These are simple programs, but the methods in it are used in almost every game and in movie CGI. There are several programs in this block, so you will need to move quickly to finish on time. Remember you can come back Wednesday at 4pm and work on this more, or work from your home if you have access to a computer there.
 
 You already saw in the last lesson how the properties of the onscreen (and off screen) elements show up on the right and change the way the elements look and act. Those settings change the _initial_ properties, but we can also change properties in the program, and we can do that at any time. Properties can be _dynamic_ and we can change them with the "set" property blocks, and read their current value with the "get" property blocks. For more on this, see:<BR>
@@ -39,7 +43,7 @@ If you get bored with this, or it's something you have done before, try changing
 
 When you are done, save the project and add it to your github repo. Use the "Project" menu in App Inventor, and select "Export selected project (.aia) to my computer" then in your github repo (see [Day-1 Block 1](Day-1) if you haven't set that up) select "Upload files" from the "code" tab and drag in or "choose your files" 
 
-Hurry! When you are done, do the ["quiz"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2)
+Hurry! When you are done, do the ["quiz"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2). Remember to take notes in your Wiki on GitHub to remember important ideas in your own words. 
 
 ### Mole Mash
 This is our first Video Game. It starts out pretty lame, but gets to be more fun as you go, especially if you customize it. But there are a couple of ideas we need first. 
@@ -50,13 +54,41 @@ http://www.appinventor.org/content/CourseInABox/drawAnimate/IncrementingNugget
 The _Clock_ object has a property called _TimerInterval_ and an event called _Timer_. The Clock.Timer event gets done every Clock.TimerInterval milliseconds. Milliseconds are thousands of a second, so a TimerInterval of 1000 makes the Timer event happen once a second. For more on this, see:<BR>
 http://www.appinventor.org/content/CourseInABox/drawAnimate/timerevent
 
+_Proceedures_ are a really important idea as well, but it's explained by using it in the video. They are also called _Subroutines_ (e.g. in BASIC) or _Functions_ (e.g. in Javascript). 
 
+And conditional execution is critical! You can use _If_ or _If_ and _Else_ to only do something under certain conditions. You'll see how in the video. 
 
+Get started by downloading<BR>
+http://www.appinventor.org/starterApps/AndroidMashStarter.aia
+<BR>It has the pictures and sounds for this app. You can always change them to your own later. Then start the videos at:<BR>
+http://www.appinventor.org/content/CourseInABox/drawAnimate/MoleMash
 
+Note that the Timer event fires every second no matter what. Even if you don't have valid X and Y locations for the sprite. That will cause an error. You can take the MoveTo block out of the Time event until you have it ready to put back in. 
+
+Sound.Vibrate may not work on the Emulator. You can use the Sound.Play block instead, and in the designer, set the Sound.Source property to the DROIDsound.mp3 file. Or you can add a TextToSpeech block in the designer, and then use it's Speak method to deliver a Text message.
+
+There are a LOT of opportunities to make this game better. As the score increases, move the sprite more often. Give the sprite a shield and decrease the score if the player clicks it when the shield is up. Add "bomb" sprites at random positions at random times, and have the target sprite start moving towards them. If it gets to one, your score goes to zero, but if you click the bomb in time, it disappears. Seriously, the possibilities are endless. But for now, we need to move on. 
+
+Take ["Quiz 2"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2) to review what you learned. Remember to take notes in your Wiki on GitHub to remember important ideas in your own words. 
 
 ### Pong
-Pong was the first video game. Ever. 
+Pong was the first coin operated video game. And it didn't even have a computer in it. When the builder, Nolan Bushnell, got a call that it was busted, he was upset until he realized the problem was the coin box had filled up overnight. There is money in video games... far more than in movies. [18.4 BILLION last year](https://www.statista.com/topics/868/video-games/)
 
-Let's talk a little about ideas for applications that could solve a problem in the world. 
+_Sprites_ make animation very easy. You can tell a sprite to move a certain number of pixels (they are calling that _speed_) each time _interval_ and in whatever _direction_ you set. Note: It will only move when it's _enabled_. You can give default properties to a sprite of course, but usually you want your program to update those properties on the fly. More more on that, see:<BR>
+http://www.appinventor.org/content/CourseInABox/drawAnimate/AnimatonNugget
 
+We can also do more complex animation on our own, by coupling the Clock object to the Sprites MoveTo or other properties using variables. With a little math, we can even simulate real world physics and make a ball bounce on the screen. Or an NPC fly through the air in a realistic way when you blast it. For a start on that idea, see:<BR>
+http://www.appinventor.org/content/CourseInABox/drawAnimate/HowAnimationWorks
+<BR>For extra credit, set a variable to 0, then add it to the Y position of the ball every timer event, and double it. When the Y is greater than the canvas.height, make the variable negative, and change the program so if it's negative, it divides it by 2. 
+
+All gamers know about FPS. Frames Per Second are the TimerInterval divided _into_ 1. So FPS = 1 / TimerInterval. (Keep in mind TimerInterval is in milliseconds). What happens in a game when the FPS is too high for the computer?
+
+Download the starter from<BR>
+http://www.appinventor.org/starterApps/PongStarter.aia
+<BR>And import the project. 
+
+The videos are here:<BR>
+http://www.appinventor.org/content/CourseInABox/drawAnimate/PongTutorial
+
+## Break: 2:30 to 3pm
 ## Block 4
