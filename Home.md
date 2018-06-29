@@ -93,6 +93,9 @@ http://www.appinventor.org/starterApps/PongStarter.aia
 
 The videos are here:<BR>
 http://www.appinventor.org/content/CourseInABox/drawAnimate/PongTutorial
+<BR>Hurry, there are EIGHT!
+
+Take ["Quiz 3"](http://www.appinventor.org/content/CourseInABox/drawAnimate/Quiz2) and remember to take notes about things you feel are important in your github wiki. 
 
 ## Break: 2:30 to 3pm
 ## Block 4
