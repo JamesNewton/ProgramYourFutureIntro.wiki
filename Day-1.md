@@ -58,6 +58,12 @@ http://ai2.appinventor.mit.edu
 http://www.appinventor.org/content/CourseInABox/Intro/IHaveADream
 <BR> You will be listening to videos, so please wear the headsets or if that isn't possible, keep the volume as low as you can to avoid disturbing your neighbors.
 
+The video will direct you to download the starter App. The page for that is:<BR>
+http://www.appinventor.org/starterApps
+<BR>If you get a "network error" try using a different browser. E.g. if it won't download in Safari, try Chrome.
+
 When you are ready to try your app, click Connect / AI Companion if you have an Android phone and are running the app from the play store, and click Connect / Emulator if you are using aiStarter on your PC. They take a _amazingly_ long time to start. Be patient, read the little messages on the web page and follow their directions. Once you are connected, any changes you make to your program should automatically be updated on your phone or in the Emulator automatically. 
 
-Again, if you have problems, questions, comments, etc... raise an issue (top left of the page, under the project name, just right of "Code") and your instructor will get back to you. 
+_If you can't get the Emulator to start in one browser, switch to the other. It seem to work better in Safari than in Chrome._
+
+Again, if you have problems, questions, comments, etc... raise an issue (top left of the page, under the project name, just right of "Code") and your instructor will get back to you. Or if you are working at home, [raise an Issue on this repo](https://github.com/JamesNewton/ProgramYourFutureIntro/issues/new) and I'll get back to you as soon as possible. 
