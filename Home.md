@@ -28,7 +28,7 @@ Open up app inventor in one tab:<BR>
 http://ai2.appinventor.mit.edu
 <BR>and then open the video set in another and start following the instructions. <BR>
 http://www.appinventor.org/content/CourseInABox/drawAnimate/PaintPot
-<BR>Raise your hand and wait for an assistant if you have questions or problems. Remember: The first time you start the Emulator, it takes _forever_! Just be patient, read the little notifications, and then keep it open, it will update quickly and automatically as you change your program.
+<BR>Raise your hand and wait for an assistant if you have questions or problems. Remember: The first time you start the Emulator, it takes _forever_! Just be patient, read the little notifications, and then keep it open, it will update quickly and automatically as you change your program. _If you can't get the Emulator to start in one browser, switch to the other. It seem to work better in Safari._
 
 Note: There are SEVEN videos (scroll down a bit to see the list) so as fast as you get one done, go on to the next.
 
@@ -63,7 +63,9 @@ And conditional execution is critical! You can use _If_ or _If_ and _Else_ to on
 
 Get started by downloading<BR>
 http://www.appinventor.org/starterApps/AndroidMashStarter.aia
-<BR>It has the pictures and sounds for this app. You can always change them to your own later. Then start the videos at:<BR>
+<BR>It has the pictures and sounds for this app. You can always change them to your own later. 
+_note: If you get a "network error" using one browser, try another. e.g. if you can't download it in Safari, try Chrome or if Chrome doesn't work, try Safari._
+Then start the videos at:<BR>
 http://www.appinventor.org/content/CourseInABox/drawAnimate/MoleMash
 
 Note that the Timer event fires every second no matter what. Even if you don't have valid X and Y locations for the sprite. That will cause an error. You can take the MoveTo block out of the Time event until you have it ready to put back in. 
