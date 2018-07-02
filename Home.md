@@ -13,7 +13,13 @@ http://www.appinventor.org/content/CourseInABox/textingLocation/ListsNugget
 Another important idea is _Persistance_ where data can be stored in the phone even when the app is closed or the phone is restarted. This can be added with the TinyDB component.<BR>
 http://www.appinventor.org/content/CourseInABox/textingLocation/PersistenceNugget
 
-http://www.appinventor.org/content/CourseInABox/textingLocation
+The sample application tries to send texts. I haven't been able to verify that will work from the Emulator. It may only work with a real phone, which we can't use because the machines aren't on a WiFi network and we haven't had USB cables or real phones. If you have an Android phone, bring it, and bring your charging cable so we can try a USB connection.
+
+As always, open App Inventor in a new tab:<BR>
+http://ai2.appinventor.mit.edu
+<BR> and follow the videos at:<BR>
+http://www.appinventor.org/content/CourseInABox/textingLocation/NoTexting
+
 
 ## Block 6 Location aware apps
 
