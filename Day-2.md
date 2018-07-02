@@ -1,4 +1,3 @@
-# Day 2
 ## Block 3 "Drawing and Animated Games" 1pm to 2:30pm
 
 Let's take a little time talk a little about ideas for applications that could solve a problem in the world. And then we will dive into the lessons.
