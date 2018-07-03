@@ -1,18 +1,22 @@
+## Block 7: iOS XCode Swift 1pm to 2:30. 
+
 _Check to see if these links work from Malcolm X_
 
-Your Android programming was with blocks, but although it makes it a little easier, you still learn a lot about programming. It's a good idea to continue with block programming on your own time to learn programming ideas without having to deal with syntax, typing, and other things that distract and slow down. The layout system ("Design" tab) in App Inventor is also simplified. Please understand: That is NOT specific to Android! App Inventor can be used for 
+Your Android programming was with blocks, but although it makes it a little easier, you still learn a lot about programming. It's a good idea to continue with block programming on your own time to learn programming ideas without having to deal with syntax, typing, and other things that distract and slow down. The layout system ("Design" tab) in App Inventor is also simplified. Please understand: That is NOT specific to Android! You can write "serious" text code for Android and there are block programming systems for iOS. 
 
-But we are spooling up now and moving into a more complex system, a very complete IDE (_what does IDE stand for? Make a note in github_) and text programming. 
+But we are spooling up now and moving into a more complex system, a very complete IDE (_what does IDE stand for? Make a note in github_) and actual text programming. The class will move faster, you will need to rush to keep up or work on your own time to catch up.
 
 We are going to use this video series<BR>
 https://codewithchris.com/how-to-make-iphone-apps-with-no-programming-experience/
 <BR>A video series of about the right length with "hello world" in the first video, and a card game as the finished project.
 
-The total length of the videos is a little bit more than the actual time we have. So, in youtube, click the gear in the lower right, then select "speed" and change it to 1.5. You will get done faster, and have time to pause the video when you need to. HURRY!
+The total length of the videos is a little bit more than the actual time we have. So, in youtube, click the gear in the lower right, then select "speed" and change it to 1.5. You will get done faster, and have time to pause the video when you need to. HURRY! 
+
+_Programmer: An organism that turns caffeine and cold pizza into code... at a high rate of speed... while not appearing to move._
 
 - Lesson 1: Intro, getting started with XCode<BR>
 https://www.youtube.com/watch?v=YIZxSZJMU2Y
-<BR>
+<BR>Just a quick video on how to get started in XCode. HURRY!
 
 - Lesson 2: Autolayout, basic screen setup<BR>
 https://www.youtube.com/watch?v=aUTj6uiJpOc
@@ -26,7 +30,29 @@ https://www.youtube.com/watch?v=m6etXFenlpg
 https://www.youtube.com/watch?v=FDArb30hD0g
 <BR>For this one, you will need [his image assets](https://codewithchris.com/code/Lesson4Assets.zip) because they have the card faces in different sizes.
 
-Also <BR>
+## Break:  2:30 to 3pm
+
+## Block 7: Swift language, iOS War card game 3 to 4:30pm (or 5 if you need extra time)
+
+Now we are moving into "real" programming, or more difficult programming because you have to start memorizing the commands. If you have to look up the "spelling" and "grammar" of everything you code, you won't get done in time. You can get a [Swift cheat-sheet](https://codewithchris.com/swift-cheat-sheet/) from the author if you share your email address with him (expect spam).
+
+In App Inventor, we didn't have to worry about what _type_ of data we are storing in a variable. The variable "boxes" were one size fits all. Maybe they are bags? Anyway, Swift is a typed language, so each variable can only hold a number, or a string, or whatever. You can't assign a number to a string variable (unless you convert it into a string) and you can't assign a string to a number variable (unless it can be converted into a number). What's the difference? "123" is not 123 and "Five" is not 5. Even more confusing, 1.23 is a different _type_ of number, called a "float" and 123 is an "integer" so they are NOT the same type! You can't change 123 to 1.23 because that's changing an integer to a float. Swift "guesses" the data type from the first value you assign. Better hope it guesses correctly? Well, there are tricks to hint to Swift which type to make. If you want a float, but you want it to start as a zero, don't assign it 0, because it will think it's an integer, but instead use 0.0 which is the float version of zero. This sort of confusion goes on and on, so watch out for it. Why do something so annoying? Because it makes the program run faster, and more reliably. 
+
+Also Swift has constants (or constant variables, but that sounds wrong) which can have values, but you can't change the values. 
+
+- Lesson 5: Swift Programming<BR>
+https://www.youtube.com/watch?v=-zIBlg-I5BY
+<BR>Getting started with Swift, and how it does variables, constants and data types. Welcome to big time programming. HURRY!
+
+- Lesson 6: Functions<BR>
+https://www.youtube.com/watch?v=Z8uKuNiHfIQ
+<BR>Functions are like the Procedures we used in App Inventor, but more complex. HURRY!
+
+- Lesson 7: Classes<BR>
+https://www.youtube.com/watch?v=fLOIkGZvYm8
+<BR>Classes are "an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods)." HURRY!
+
+Other resources <BR>
 - A guided tour of Swift from Apple<BR>
 https://docs.swift.org/swift-book/GuidedTour/GuidedTour.html#
 
