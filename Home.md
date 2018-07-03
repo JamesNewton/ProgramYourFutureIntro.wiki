@@ -34,4 +34,4 @@ http://www.appinventor.org/content/CourseInABox/textingLocation/LocationNugget
 http://ai2.appinventor.mit.edu/?galleryId=6563992209195008
 <BR> Just click "open the app" and accept (or change) the app name. 
 
-[Day-4] is in development and subject to change.
+[Day 4](Day-4) is in development and subject to change.
