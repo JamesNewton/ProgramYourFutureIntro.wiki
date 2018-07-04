@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=YIZxSZJMU2Y
 
 - Lesson 2: Autolayout, basic screen setup<BR>
 https://www.youtube.com/watch?v=aUTj6uiJpOc
-<BR>You can get the [picture he used](https://codewithchris.com/code/Lesson2Assets.zip) (note: you may need to switch browser to download) but there is no reason you can't use an image that makes you happy instead. I really recommend you pick your own photo.
+<BR>You can get the [picture he used](https://codewithchris.com/code/Lesson2Assets.zip) (note: you may need to switch browser to download) but there is no reason you can't use an image that makes you happy instead. I really recommend you pick your own photo and change the layout to make it look good for you.
 
 - Lesson 3: Stacked views.<BR>
 https://www.youtube.com/watch?v=m6etXFenlpg
@@ -34,7 +34,7 @@ https://www.youtube.com/watch?v=FDArb30hD0g
 
 ## Block 7: Swift language, iOS War card game 3 to 4:30pm (or 5 if you need extra time)
 
-Now we are moving into "real" programming, or more difficult programming because you have to start memorizing the commands. If you have to look up the "spelling" and "grammar" of everything you code, you won't get done in time. You can get a [Swift cheat-sheet](https://codewithchris.com/swift-cheat-sheet/) from the author if you share your email address with him (expect spam).
+Now we are moving into "real" programming, or more difficult programming because you have to start memorizing the commands. If you have to look up the "spelling" and "grammar" of everything you code, you won't get done in time. You can get a [Swift cheat-sheet](https://codewithchris.com/swift-cheat-sheet/) from the author if you share your email address with him (expect spam) but I've seen it and I think your own notes would be better.
 
 In App Inventor, we didn't have to worry about what _type_ of data we are storing in a variable. The variable "boxes" were one size fits all. Maybe they are bags? Anyway, Swift is a typed language, so each variable can only hold a number, or a string, or whatever. You can't assign a number to a string variable (unless you convert it into a string) and you can't assign a string to a number variable (unless it can be converted into a number). What's the difference? "123" is not 123 and "Five" is not 5. Even more confusing, 1.23 is a different _type_ of number, called a "float" and 123 is an "integer" so they are NOT the same type! You can't change 123 to 1.23 because that's changing an integer to a float. Swift "guesses" the data type from the first value you assign. Better hope it guesses correctly? Well, there are tricks to hint to Swift which type to make. If you want a float, but you want it to start as a zero, don't assign it 0, because it will think it's an integer, but instead use 0.0 which is the float version of zero. This sort of confusion goes on and on, so watch out for it. Why do something so annoying? Because it makes the program run faster, and more reliably. 
 
