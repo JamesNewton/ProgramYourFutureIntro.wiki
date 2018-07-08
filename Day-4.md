@@ -1,6 +1,6 @@
 ## Block 7: iOS XCode Swift 1pm to 2:30. 
 
-_Check to see if these links work from Malcolm X_
+First step: Run Xcode and get us to log you in with the admin user name and password. Xcode will want to update, and that will take a while. 
 
 Your Android programming was with blocks, but although it makes it a little easier, you still learn a lot about programming. It's a good idea to continue with block programming on your own time to learn programming ideas without having to deal with syntax, typing, and other things that distract and slow down. The layout system ("Design" tab) in App Inventor is also simplified. Please understand: That is NOT specific to Android! You can write "serious" text code for Android and there are block programming systems for iOS. 
 
