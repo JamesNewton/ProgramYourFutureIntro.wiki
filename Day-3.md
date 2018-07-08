@@ -29,8 +29,8 @@ Follow the videos at:<BR>
 http://www.appinventor.org/content/CourseInABox/textingLocation/NoTexting
 <BR>And do try to build the app, but keep in mind, if you don't have a real phone, you can't actually send the texts.
 
-## Break: 2:30 to 4 pm
-## Block 6: Location aware apps 4 to 4:30
+## Break: 2:30 to 3 pm
+## Block 6: Location aware apps 3 to 4:30
 
 http://www.appinventor.org/content/CourseInABox/textingLocation/WhereAmI
 
