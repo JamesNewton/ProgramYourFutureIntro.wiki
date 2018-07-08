@@ -1,7 +1,15 @@
 # Day 3
 ## Block 5 Lists, For-Each, and Persistence. 1 to 2:30pm
 
-The sample application tries to send texts. Texting will not work from the Emulator, it can only work with a real phone, which we can't use because the machines at Malcolm X aren't on a WiFi network and we haven't had USB cables or real phones. If you have an Android phone, bring it, and bring your charging cable so we can try a [USB debug connection](http://appinventor.mit.edu/explore/ai2/setup-device-usb.html). Otherwise, just replace the texting component with a label and set the label text to the message to simulate sending the text. The key point is that you can program a real phone to send messages of some sort to other people, get messages, and respond automatically. 
+The sample application tries to send texts. Texting will not work from the Emulator, it can only work with a real phone, which we can't use because the machines at Malcolm X aren't on a WiFi network and we haven't had USB cables or real phones. If you have an Android phone, bring it, and bring your charging cable so we can try a [USB debug connection](http://appinventor.mit.edu/explore/ai2/setup-device-usb.html). 
+
+- On Android 4.2 and newer, Developer options is hidden by default. To make it available, go to Settings > About phone and tap Build number seven times. Return to the previous screen to find Developer options, including "USB Debugging".
+- Settings > Developer options, USB Debugging to ON (if it's grayed out, disconnect the USB cable, turn it on, reconnect)
+- Download the [App Inventor Companion](https://play.google.com/store/apps/details?id=edu.mit.appinventor.aicompanion3) on your phone. Here is the scan code if you want to use that:<BR>
+![App Inventor Companion](http://appinventor.mit.edu/explore/sites/all/files/SetupAI2/ai2storecompanionQR.png)
+- In [App Inventor](http://ai2.appinventor.mit.edu), use Connect, USB instead. It should automatically start on the phone.
+
+Otherwise, just replace the texting component with a label and set the label text to the message to simulate sending the text. The key point is that you can program a real phone to send messages of some sort to other people, get messages, and respond automatically. 
 
 Open up App Inventor<BR>
 http://ai2.appinventor.mit.edu
