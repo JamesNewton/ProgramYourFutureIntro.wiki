@@ -36,11 +36,11 @@ http://www.appinventor.org/content/CourseInABox/textingLocation/WhereAmI
 
 You can use your cell phone GPS or other location service to detect when your position changes, and then store your location, show it on a map, or save a place to find later. <BR>
 http://www.appinventor.org/content/CourseInABox/textingLocation/LocationNugget
-<BR>_Note: This will NOT work on the emulator as it requires a google account and the emulator won't let you log in._ If you have an actual Android phone and can connect on the same WiFi or use the USB cable, you can play with a ready made app at:<BR>
+<BR>_Note: This will NOT work on the emulator on Windows, as it requires a google account and the emulator won't let you log in. It DOES work in the emulator on the iMac_ If you have an actual Android phone and can connect on the same WiFi or use the USB cable, you can play with a ready made app at:<BR>
 http://ai2.appinventor.mit.edu/?galleryId=6563992209195008
 <BR> Just click "open the app" and accept (or change) the app name. 
 
-If you don't have an actual phone, don't spend a lot of time on this location stuff. Just review the ideas and then spend your time learning more about the database and other related concepts. This tutorial is really good and shows how to build a database program which you could adapt into something useful. E.g. tracking a collection of some sort...
+If you are on Windows and don't have an actual phone, don't spend a lot of time on this location stuff. Just review the ideas and then spend your time learning more about the database and other related concepts. This tutorial is really good and shows how to build a database program which you could adapt into something useful. E.g. tracking a collection of some sort...
 
 https://appinventor.pevest.com/?p=58
 
