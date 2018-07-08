@@ -40,7 +40,11 @@ http://www.appinventor.org/content/CourseInABox/textingLocation/LocationNugget
 http://ai2.appinventor.mit.edu/?galleryId=6563992209195008
 <BR> Just click "open the app" and accept (or change) the app name. 
 
-Try to think of an app that uses location information to solve a problem and start a page about it in your wiki. or just start a page about any app you want to write. Examples:
+If you don't have an actual phone, don't spend a lot of time on this location stuff. Just review the ideas and then spend your time learning more about the database and other related concepts. This tutorial is really good and shows how to build a database program which you could adapt into something useful. E.g. tracking a collection of some sort...
+
+https://appinventor.pevest.com/?p=58
+
+Try to think of an app that uses location information or a database or a list to solve a problem and start a page about it in your wiki. or just start a page about any app you want to write. Examples:
 - Where is the nearest person who has the same interests that I do?
 - The virtual zombies are coming from which direction (and how far do I have to run in the opposite direction to avoid them today?) 
 - Can I drive my electric car to the nearest charging station with the amount of power left in it's batteries?
