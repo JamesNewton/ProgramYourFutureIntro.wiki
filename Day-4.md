@@ -4,7 +4,7 @@ _Check to see if these links work from Malcolm X_
 
 Your Android programming was with blocks, but although it makes it a little easier, you still learn a lot about programming. It's a good idea to continue with block programming on your own time to learn programming ideas without having to deal with syntax, typing, and other things that distract and slow down. The layout system ("Design" tab) in App Inventor is also simplified. Please understand: That is NOT specific to Android! You can write "serious" text code for Android and there are block programming systems for iOS. 
 
-But we are spooling up now and moving into a more complex system, a very complete IDE (_what does IDE stand for? Make a note in github_) and actual text programming. The class will move faster, you will need to rush to keep up or work on your own time to catch up.
+But we are spooling up now and moving into a more complex system, a very complete IDE (_what does IDE stand for? Make a note in github_) and actual text programming. The class will move faster, you will need to rush to keep up or work on your own time to catch up. Luckily the iPhone emulator seems to be a bit better, so we can do more without a real phone. If you DO have a real iPhone, I recommend using it.
 
 We are going to use this video series<BR>
 https://codewithchris.com/how-to-make-iphone-apps-with-no-programming-experience/
