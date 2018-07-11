@@ -48,7 +48,7 @@ https://www.youtube.com/watch?v=FDArb30hD0g
 
 IMPORTANT: Note that your computers will totally ERASE anything you have after the break, and this lesson starts a new project that we will be building on. Its very important that you use the special location to save the project before you leave for break. 
 
-You should also upload the project to your GitHub repo. Just go to YOUR repo, to the '<> Code' tab, select 'Upload files' and drag in the project folder from the desktop.
+You should also upload the project to your GitHub repo. Just go to YOUR repo, to the '<> Code' tab, select 'Upload files' and drag in the project folder from the desktop. When you are working from your own computer, you can setup a direct connection between Xcode and GitHub to make this process more automatic.
 
 ## Break:  2:30 to 3pm
 
