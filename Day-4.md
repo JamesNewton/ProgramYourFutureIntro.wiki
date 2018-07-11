@@ -40,9 +40,15 @@ Check your constraints carefully by clicking each element in the list and ensuri
 https://www.youtube.com/watch?v=m6etXFenlpg
 <BR>Again, [his images](https://codewithchris.com/code/Lesson3Assets.zip) but use your own to build a menu for your favorite foods. Keep in mind, you don't need to do every single thing he does, just learn from it and use what you learn to get the job done. You can make a lot of money building apps like this for restaurants. 
 
+Pay close attention to the arrangement of the objects in the document outline
+
 - Lesson 4: Starting on the War card game<BR>
 https://www.youtube.com/watch?v=FDArb30hD0g
 <BR>For this one, you will need [his image assets](https://codewithchris.com/code/Lesson4Assets.zip) because they have the card faces in different sizes.
+
+IMPORTANT: Note that your computers will totally ERASE anything you have after the break, and this lesson starts a new project that we will be building on. Its very important that you use the special location to save the project before you leave for break. 
+
+You should also upload the project to your GitHub repo. Just go to YOUR repo, to the '<> Code' tab, select 'Upload files' and drag in the project folder from the desktop.
 
 ## Break:  2:30 to 3pm
 
