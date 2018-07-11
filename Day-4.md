@@ -15,7 +15,7 @@ The total length of the videos is a little bit more than the actual time we have
 _Programmer: An organism that turns caffeine and cold pizza into code... at a high rate of speed... while not appearing to move._
 
 - Lesson 1: Intro, getting started with XCode<BR>
-https://www.youtube.com/watch?v=YIZxSZJMU2Y
+https://www.youtube.com/watch?v=YIZxSZJMU2Y _hint: Hold down 'command' and click the link to open in a new tab_
 <BR>Just a quick video on how to get started in XCode. HURRY!
 <BR>_Note: If you are working on your own, you will need to install Xcode from the App Store, but to do that, you will need an Apple ID. They will want your email, phone, and a payment method and will verify all that before you can continue. Xcode 9.4.1 requires macOS 10.13.2 or later_
 
