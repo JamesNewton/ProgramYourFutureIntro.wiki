@@ -28,9 +28,13 @@ https://www.youtube.com/watch?v=aUTj6uiJpOc
 
 At 7:00 He makes a mistake when working with the constraints. You need to UNcheck 'Constrain to margins' _before_ you start changing the pulldowns from 'Safe area' to 'View' or it won't respect your choice. That's why he had trouble with the first one. 
 
-Also notice that each time you add a constraint, it puts it in the constraint list as a new entry. It doesn't overwrite the old version of the constraint. So if you end up with a bad one, be sure to delete it before adding a new one or they will conflict and cause errors.
+Also notice that each time you add a constraint with the little tool that looks like a tie fighter, it puts it in the constraint list as a new entry; it doesn't overwrite the old version of the constraint. So if you end up with a bad one, be sure to delete it before adding a new one or they will conflict and cause errors.
 
 I took the time to reverse all the constraints that went in 'backwards' as it just bothered me. E.g. it should be 'landscape.top = top' and not 'top = landscape.top'. It seems to work either way, until you get to the view.height part (at 16:42 in the video), but I like being neat because it helps me avoid confusion in the future.
+
+Also notice that the order matters if the constraint constant is not zero. E.g. if you specify the label.trailing as 20 from the Superview.trailing, that puts it off the right edge of the screen. In that case, you want the constant to be -20 (negative 20) instead. 
+
+Check your constraints carefully by clicking each element in the list and ensuring the little bars are blue, not red and show up were you expect.
 
 - Lesson 3: Stacked views.<BR>
 https://www.youtube.com/watch?v=m6etXFenlpg
