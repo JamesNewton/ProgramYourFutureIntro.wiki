@@ -48,7 +48,11 @@ https://www.youtube.com/watch?v=FDArb30hD0g
 
 IMPORTANT: Note that your computers will totally ERASE anything you have after the break, and this lesson starts a new project that we will be building on. Its very important that you use the special location to save the project before you leave for break. 
 
-You should also upload the project to your GitHub repo. Just go to YOUR repo, to the '<> Code' tab, select 'Upload files' and drag in the project folder from the desktop. When you are working from your own computer, you can setup a direct connection between Xcode and GitHub to make this process more automatic.
+You should also upload the project to your GitHub repo. The basic way to do this is just go to YOUR repo, to the '<> Code' tab, select 'Upload files' and drag in the project folder from the desktop. 
+
+The better way to do this, especially if you are working from your own computer, is to setup a direct connection between Xcode and GitHub to make this process more automatic. Go to the 'Source Control Navigator' (it's the second icon from the left, next to the 'Project Navigator'). Now, control+click on the '_project name_ master' line, and select 'Create _project name_ Remote on GitHub'. Pull down the 'Account' line and select 'Add a GitHub Account...' then enter your GitHub username and password. You can edit the repo name and description, but keep the visibility and remote name the same, then click 'Create'. Go back to your GitHub account and check under your user name, 'profile', 'Repositories' to see the new repo has been created. 
+
+When your files are gone from the computer, or you are working on a new computer, you can go to your GitHub.com repo for the project (not the ProgramYourFuture one) and on the code tab, under 'Clone or download' just select 'Open in Xcode'. It will ask where you want to save it, and you are right back to work.
 
 ## Break:  2:30 to 3pm
 
