@@ -15,15 +15,18 @@ The total length of the videos is a little bit more than the actual time we have
 _Programmer: An organism that turns caffeine and cold pizza into code... at a high rate of speed... while not appearing to move._
 
 - Lesson 1: Intro, getting started with XCode<BR>
-https://www.youtube.com/watch?v=YIZxSZJMU2Y _hint: Hold down 'command' and click the link to open in a new tab_
+https://www.youtube.com/watch?v=YIZxSZJMU2Y 
 <BR>Just a quick video on how to get started in XCode. HURRY!
+<BR>_hint: Hold down 'command' and click the link to open in a new tab_
 <BR>_Note: If you are working on your own, you will need to install Xcode from the App Store, but to do that, you will need an Apple ID. They will want your email, phone, and a payment method and will verify all that before you can continue. Xcode 9.4.1 requires macOS 10.13.2 or later_
 
 Note that most IDE's have those templates where you can start from blank or from something that is pre-setup for a certain type of project. The layout of the screen is also pretty standard. Navigator on the left, main workspace in the center, properties on the right. Usually you can re-arrange those, but that format works well.
 
 - Lesson 2: Autolayout, basic screen setup<BR>
 https://www.youtube.com/watch?v=aUTj6uiJpOc
-<BR>You can get the [picture he used](https://codewithchris.com/code/Lesson2Assets.zip) (note: you may need to switch browser to download) but there is no reason you can't use an image that makes you happy instead. I really recommend you pick your own photo and change the layout to make it look good for you.
+<BR>You can get the [picture he used](https://codewithchris.com/code/Lesson2Assets.zip) (note: you may need to switch browser to download) but there is no reason you can't use an image that makes you happy instead. I really recommend you pick your own photo and change the layout to make it look good for you. I wasn't able to drag either image in, but with control+click under 'app icon' I selected 'import...' and then I could find the download and bring it in that way.
+
+He makes a mistake when working with the constraints. You need to UNcheck 'Constrain to margins' _before_ you start changing the pulldowns from 'Safe area' to 'View' or it won't respect your choice. 
 
 - Lesson 3: Stacked views.<BR>
 https://www.youtube.com/watch?v=m6etXFenlpg
