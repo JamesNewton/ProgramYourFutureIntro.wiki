@@ -26,7 +26,11 @@ Note that most IDE's have those templates where you can start from blank or from
 https://www.youtube.com/watch?v=aUTj6uiJpOc
 <BR>You can get the [picture he used](https://codewithchris.com/code/Lesson2Assets.zip) (note: you may need to switch browser to download) but there is no reason you can't use an image that makes you happy instead. I really recommend you pick your own photo and change the layout to make it look good for you. I wasn't able to drag either image in, but with control+click under 'app icon' I selected 'import...' and then I could find the download and bring it in that way.
 
-He makes a mistake when working with the constraints. You need to UNcheck 'Constrain to margins' _before_ you start changing the pulldowns from 'Safe area' to 'View' or it won't respect your choice. 
+At 7:00 He makes a mistake when working with the constraints. You need to UNcheck 'Constrain to margins' _before_ you start changing the pulldowns from 'Safe area' to 'View' or it won't respect your choice. That's why he had trouble with the first one. 
+
+Also notice that each time you add a constraint, it puts it in the constraint list as a new entry. It doesn't overwrite the old version of the constraint. So if you end up with a bad one, be sure to delete it before adding a new one or they will conflict and cause errors.
+
+I took the time to reverse all the constraints that went in 'backwards' as it just bothered me. E.g. it should be 'landscape.top = top' and not 'top = landscape.top'. It seems to work either way, until you get to the view.height part (at 16:42 in the video), but I like being neat because it helps me avoid confusion in the future.
 
 - Lesson 3: Stacked views.<BR>
 https://www.youtube.com/watch?v=m6etXFenlpg
