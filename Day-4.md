@@ -81,9 +81,23 @@ A lot of _good_ programming is keeping yourself, or the next person (which might
 https://www.youtube.com/watch?v=Z8uKuNiHfIQ
 <BR>Functions are like the Procedures we used in App Inventor, but more complex. HURRY!
 
+Functions are _defined_ at compile time, but they don't execute until _runtime_.
+
+Parameters can be constants at compile time (the function DOES know what it's being passed when it compiles) or variables (the function does NOT know what it's getting until runtime). With variables, if the function knows what _type_ of data it is going to get, it doesn't need to include as many different processes as it would if it doesn't know the type.
+
+Changing the number or type of parameters that a function takes can cause errors somewhere else in the program where the function is called, until the call is changed to match it. In very large programs, this is a serious issue. It can be better to make a new function, that takes care of the new parameters, and calls the old function with the remaining parameters. Argument labels are a great feature in Swift; use them.
+
+"Information hiding" includes the idea that variables used inside a function should not be accessible outside the function even if there is a variable outside with the same name. That way, you don't have to keep track of what variable names were used in the functions. You can re-used variable names and they don't interfere with each other.
+
 - Lesson 7: Classes<BR>
 https://www.youtube.com/watch?v=fLOIkGZvYm8
-<BR>Classes are "an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods)." HURRY!
+<BR>Classes are "an extensible program-code-template for creating objects, providing initial values for state (member variables) and implementations of behavior (member functions or methods)." This is an advanced, but important concept, and it's great to start learning it now. HURRY!
+
+"Scope" is also an important concept that you will need to understand during your programming career. It's related to Information Hiding. When you try to access a variable declared in a function (or class) from outside, you can't because it's out of scope.
+
+I like to think of Classes as descriptions of physical, real, objects. There is a rock class. A human class. A car class. It is the description of everything that makes a car a car; its methods (like "go", "stop", etc..), it's status or variables (like it's speed, position, direction, weight), and it's properties or constants (like color, size, or strength). 
+
+It's important to understand that the description of an object (Class) is NOT the object. The car class explains what a car is... it isn't a car. To make a car, you have to "instantiate" (pronounced "in" "Stan" "tea" "ate") the car as a variable object. 
 
 Other resources <BR>
 - A guided tour of Swift from Apple<BR>
