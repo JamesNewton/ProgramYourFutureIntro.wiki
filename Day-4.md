@@ -1,4 +1,5 @@
 ## Block 7: iOS XCode Swift 1pm to 2:30. 
+_verify that playground is accessible on locked down machines at Malcolm X_
 
 First step: Run Xcode and get us to log you in with the admin user name and password. Xcode will want to update, and that will take a while. 
 
@@ -44,7 +45,7 @@ Pay close attention to the arrangement of the objects in the document outline
 
 - Lesson 4: Starting on the War card game<BR>
 https://www.youtube.com/watch?v=FDArb30hD0g
-<BR>For this one, you will need [his image assets](https://codewithchris.com/code/Lesson4Assets.zip) because they have the card faces in different sizes.
+<BR>This builds a complex view and introduces variations by device size. For this one, you will need [his image assets](https://codewithchris.com/code/Lesson4Assets.zip) because they have the card faces in different sizes.
 
 IMPORTANT: Note that your computers will totally ERASE anything you have after the break, and this lesson starts a new project that we will be building on. Its very important that you use the special location to save the project before you leave for break. 
 
@@ -66,7 +67,7 @@ Also Swift has constants (or constant variables, but that sounds wrong) which ca
 
 - Lesson 5: Swift Programming<BR>
 https://www.youtube.com/watch?v=-zIBlg-I5BY
-<BR>Getting started with Swift, and how it does variables, constants and data types. Welcome to big time programming. HURRY!
+<BR>Getting started with Swift, and how it does variables, constants and data types. Welcome to big time programming. HURRY! _you may need to ask an assistant to enter an admin password for you when you open the playground_
 
 - Lesson 6: Functions<BR>
 https://www.youtube.com/watch?v=Z8uKuNiHfIQ
