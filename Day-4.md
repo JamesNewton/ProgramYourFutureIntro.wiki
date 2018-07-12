@@ -69,6 +69,14 @@ Also Swift has constants (or constant variables, but that sounds wrong) which ca
 https://www.youtube.com/watch?v=-zIBlg-I5BY
 <BR>Getting started with Swift, and how it does variables, constants and data types. Welcome to big time programming. HURRY! _you may need to ask an assistant to enter an admin password for you when you open the playground_
 
+Note that making good comment is _critical_ to programming because you will be re-using code, or working on the same code in the future. The you that is you today is not the same you as the you that is you in the future. 
+
+'import' in Swift, Java or '#include' in C, C++ is a way of bringing in other code, without actually adding to the file you are working on. It give you additional powers without clutter.
+
+Notice when you are typing in new commands, that the editor helps you by showing valid statements and what they take in and give back.
+
+A lot of _good_ programming is keeping yourself, or the next person (which might be you) from making a mistake. Constants are one way of doing that. Once you declare a constant (with 'let' in Swift) then no one can change it. Datatypes can also help with that, although their main reason for existing is so that the computer knows how much space to allocate for them and what sort of processes can act on them.
+
 - Lesson 6: Functions<BR>
 https://www.youtube.com/watch?v=Z8uKuNiHfIQ
 <BR>Functions are like the Procedures we used in App Inventor, but more complex. HURRY!
