@@ -95,7 +95,7 @@ https://www.youtube.com/watch?v=fLOIkGZvYm8
 
 "Scope" is also an important concept that you will need to understand during your programming career. It's related to Information Hiding. When you try to access a variable declared in a function (or class) from outside, you can't because it's out of scope.
 
-I like to think of Classes as descriptions of physical, real, objects. There is a rock class. A human class. A car class. It is the description of everything that makes a car a car; its methods (like "go", "stop", etc..), it's status or variables (like it's speed, position, direction, weight), and it's properties or constants (like color, size, or strength). 
+I like to think of Classes as descriptions of physical, real, objects. There is a rock class. A human class. A car class. It is the description of everything that makes a car a car; its methods (like "go", "stop", "crash", etc..), it's status or variables (like it's speed, position, direction, color), and it's properties or constants (like make, model, or shape). 
 
 It's important to understand that the description of an object (Class) is NOT the object. The car class explains what a car is... it isn't a car. The class is defined at compile time. To make a car, you have to "instantiate" (pronounced "in" "Stan" "tea" "ate") the car. Then, you can do things with the car at run time. For example:
 
