@@ -81,7 +81,7 @@ A lot of _good_ programming is keeping yourself, or the next person (which might
 https://www.youtube.com/watch?v=Z8uKuNiHfIQ
 <BR>Functions are like the Procedures we used in App Inventor, but more complex. HURRY!
 
-Functions are _defined_ at compile time, but they don't execute until _runtime_.
+Functions are _defined_ at compile time, but they don't execute until _runtime_. Compile time: When the program is written and turned into an executable program. This is happening automatically in the playground, which is cool. Runtime: When the program actually executes. The playground is doing this automatically after compile, so it's hard to see the difference. 
 
 Parameters can be constants at compile time (the function DOES know what it's being passed when it compiles) or variables (the function does NOT know what it's getting until runtime). With variables, if the function knows what _type_ of data it is going to get, it doesn't need to include as many different processes as it would if it doesn't know the type.
 
@@ -97,7 +97,37 @@ https://www.youtube.com/watch?v=fLOIkGZvYm8
 
 I like to think of Classes as descriptions of physical, real, objects. There is a rock class. A human class. A car class. It is the description of everything that makes a car a car; its methods (like "go", "stop", etc..), it's status or variables (like it's speed, position, direction, weight), and it's properties or constants (like color, size, or strength). 
 
-It's important to understand that the description of an object (Class) is NOT the object. The car class explains what a car is... it isn't a car. To make a car, you have to "instantiate" (pronounced "in" "Stan" "tea" "ate") the car as a variable object. 
+It's important to understand that the description of an object (Class) is NOT the object. The car class explains what a car is... it isn't a car. The class is defined at compile time. To make a car, you have to "instantiate" (pronounced "in" "Stan" "tea" "ate") the car. Then, you can do things with the car at run time. For example:
+
+````
+import UIKit
+
+class Car {
+    let model: String
+    let year: Int
+    var color: String
+    
+    init(model: String, year: Int, color:String) {
+        self.model = model
+        self.year = year
+        self.color = color
+    }
+    
+    func crash() {self.color="scrap"}
+}
+````
+Now, this only describes what a car IS (in very basic terms), it doesn't make a car. Lets make some:
+````
+let car = Car(model: "Prius", year: 2015, color: "blue") //instantiate a car from the description of car
+//car = Car(model: "Corvette", year: 2018, color: "red") //can't change a constant object
+//car.model = "C450" // can't change a constant IN an object
+car.color = "green" // CAN change a variable in a constant object
+var newCar = Car(model: "Corvette", year: 2015, color: "red") //instantiate a variable car object
+newCar = Car(model: "Tacoma", year: 2018, color: "yellow") //we can change it (what happened to the Corvette)
+//newCar.model = "Corvette" //still can't change a constant even in a variable object.
+newCar.crash() //all cars can do things
+print (newCar.color) //prints "scrap"
+````
 
 Other resources <BR>
 - A guided tour of Swift from Apple<BR>
