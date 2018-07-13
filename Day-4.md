@@ -116,16 +116,24 @@ class Car {
     func crash() {self.color="scrap"}
 }
 ````
-Now, this only describes what a car IS (in very basic terms), it doesn't make a car. Lets make some:
+Now, that only described what a car IS (in very basic terms), it doesn't make a car. Lets make some:
 ````
-let car = Car(model: "Prius", year: 2015, color: "blue") //instantiate a car from the description of car
-//car = Car(model: "Corvette", year: 2018, color: "red") //can't change a constant object
-//car.model = "C450" // can't change a constant IN an object
-car.color = "green" // CAN change a variable in a constant object
-var newCar = Car(model: "Corvette", year: 2015, color: "red") //instantiate a variable car object
-newCar = Car(model: "Tacoma", year: 2018, color: "yellow") //we can change it (what happened to the Corvette)
-//newCar.model = "Corvette" //still can't change a constant even in a variable object.
-newCar.crash() //all cars can do things
+//instantiate a car from the description of a car
+let car = Car(model: "Prius", year: 2015, color: "blue")
+//can't change a constant object (commented out because it causes an error)
+//car = Car(model: "Corvette", year: 2018, color: "red") //"Cannot assign to value"
+// can't change a constant IN an object
+//car.model = "Lambo" //if only! "Cannot assign to property"
+// CAN change a variable in a constant object
+car.color = "green" //got a paint job!
+//instantiate a variable car object
+var newCar = Car(model: "Corvette", year: 2015, color: "red")
+//Now we can change it (what happened to the Corvette?)
+newCar = Car(model: "Tacoma", year: 2018, color: "yellow")
+//still can't change a constant even in a variable object.
+//newCar.model = "Corvette" //"Cannot assign to property"
+//all cars can do the same basic things
+newCar.crash()
 print (newCar.color) //prints "scrap"
 ````
 
