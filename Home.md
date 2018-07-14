@@ -16,3 +16,8 @@ Note: On Android 4.2 and newer, Developer options is hidden by default. To make 
 ## iOS / iPhone app development
 
 [Day 4](Day-4) is in development and subject to change.
+
+
+See also:
+- https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7 Web apps are now supported on latest iOS. No need for Apple store approval. Some limitations (as expected) and a few bugs. It's new, this is the direction everyone is going in.
+- https://itunes.apple.com/us/app/pop-prototyping-on-paper/id555647796?mt=8 An app for prototyping apps from pictures. E.g. draw a picture, link parts of it to other pictures, to get an idea of what the finished app will looks like.
