@@ -23,5 +23,6 @@ See also:
 - https://itunes.apple.com/us/app/pop-prototyping-on-paper/id555647796?mt=8 An app for prototyping apps from pictures. E.g. draw a picture, link parts of it to other pictures, to get an idea of what the finished app will looks like.
 
 For WebDev
+- http://techref.massmind.org/techref/language/html/HTML5webapps.htm Building Apps that remain in the device even when not connected to the internet. Just like a regular app.
 - https://hackernoon.com/building-ar-vr-with-javascript-and-html-28acd1da0371 Building AR and VR apps with HTML
 
