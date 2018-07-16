@@ -57,7 +57,7 @@ When your files are gone from the computer, or you are working on a new computer
 
 ## Break:  2:30 to 3pm
 
-## Block 7: Swift language, iOS War card game 3 to 4:30pm (or 5 if you need extra time)
+## Block 8: Swift language, iOS War card game 3 to 4:30pm (or 5 if you need extra time)
 
 Now we are moving into "real" programming, or more difficult programming because you have to start memorizing the commands. If you have to look up the "spelling" and "grammar" of everything you code, you won't get done in time. You can get a [Swift cheat-sheet](https://codewithchris.com/swift-cheat-sheet/) from the author if you share your email address with him (expect spam) but I've seen it and I think your own notes would be better.
 
