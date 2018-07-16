@@ -1,6 +1,6 @@
 Welcome to the Program Your Future Intro wiki!
 
-## Android App Inventor
+## Section 1: Android App development iva App Inventor
 Blocks 2 through 6 are based on Android App Inventor. To build an app, open:<BR>
 http://ai2.appinventor.mit.edu
 <BR>Sign in with a Google account (required) and start coding! To test your app, you can "Connect" to the "Emulator" or install the "App Inventor Companion" from the play store on your real phone, then load the app via  QR code from "Connect" / "AI Companion" if your phone and PC are on the same WiFi (they aren't at Malcolm X) or via a USB cable, after enabling USB Debugging on the phone.
@@ -13,10 +13,13 @@ Note: On Android 4.2 and newer, Developer options is hidden by default. To make 
 
 [Day 3, Blocks 4 and 5](Day-3) Texting, persistence, for each, DBs
 
-## iOS / iPhone app development
+## Section 2: iOS app development with XCode
 
-[Day 4](Day-4) is in development and subject to change.
+[Day 4](Day-4) XCode, Swift playground.
 
+[Day 5](Day-5) is in development and subject to change.
+
+## Section 3: HTML5 / Web Dev
 
 See also:
 - https://medium.com/@firt/progressive-web-apps-on-ios-are-here-d00430dee3a7 Web apps are now supported on latest iOS. No need for Apple store approval. Some limitations (as expected) and a few bugs. It's new, this is the direction everyone is going in.
