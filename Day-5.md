@@ -52,3 +52,7 @@ print (newCar.color) //prints "scrap"
 - Lesson 8: Classes<BR>
 https://www.youtube.com/watch?v=Fbwd7i209Co
 <BR>Before you start this class, it is VERY IMPORTANT that you download your War Repo from github. Go to github.com, to your own account, and to your War repo. (created on [Day 4](Day-4), block 7, video Lesson 4). In that repo, on the <> code page, click on "Clone or download" and then "Open in XCode"
+
+- Lesson: 9: <BR>
+https://www.youtube.com/watch?v=B0jR0M3eghg
+<BR>
