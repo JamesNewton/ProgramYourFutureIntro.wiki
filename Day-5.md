@@ -71,10 +71,21 @@ But a lot of the advice applies to any IDE. For example, "only the first error m
 
 Listen very carefully, and don't hesitate to stop and ask questions. 
 
-- Lesson: 9: <BR>
+- Lesson: 9: Handling Events<BR>
 https://www.youtube.com/watch?v=B0jR0M3eghg
 <BR>Now we will actually start making our App work! We can add code that does things when an event, exposed via an IBAction, is triggered. Our code can manipulate the properties of any of the objects we placed in the storyboard and connected to the ViewController via an IBOutput. 
 
 The video also does a great job of demonstrating iterative programming: Take small steps and testing each one before continuing. This provides an opportunity for early failure, which is MUCH better than late failure. (why?) 
+
+- Lesson: 10: Finishing up the game.<BR>
+https://www.youtube.com/watch?v=5_xQg7wWFXw
+<BR>This is a pretty easy lesson, you already understand conditionals, variables, and so on. 
+
+Note the difference between = and ==. One thing I really don't like about this video is that he shows a very bad programming practice. You will often find yourself comparing a constant value, e.g. a number like 10 or a string like "hello" to a variable. When you do that ALWAYS put the constant on the left, and the variable on the right. e.g. Never do:<BR>
+`if (x = 10) { \\BAD, WRONG!`<BR>
+instead, do:<BR>
+`if (10 = x) { \\better!`<BR>
+because in the first line, you _changed_ x to the value of 10 when you intended to _compaire_ it to 10. (can you see why? stop until you see it. Ask if you don't) And the compiler won't error out on that code, it will just do what you told it to do. The second line will generate an error, and help you catch your mistake. What you really wanted to do is:<BR>
+`if (10 == x) { \\There it is!`<BR>
 
 
