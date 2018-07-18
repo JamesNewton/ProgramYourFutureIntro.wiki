@@ -1,5 +1,9 @@
 
-Because we had so much to do, only one student actually finished all the lessons from last week. I hope most of you have made up the bulk of the lessons at home or during the Wednesday Makeup session at 4pm, same location. Today we will review the last subject but we don't have time to re-watch that video (you can re-watch it before class or on the break). 
+Because we had so much to do, only one student actually finished all the lessons from last week. I hope most of you have made up the bulk of the lessons at home or during the Wednesday Makeup session at 4pm, same location. Today we will review the last subject but we don't have time to re-watch that video (you can re-watch it before class or on the break).
+
+This is serious programming, and you should be struggling to keep up. That's normal. Ask questions, and be sure you understand it. It's just going to get more complex, so be sure you are on it.
+
+Also: It's very important to understand that this is NOT unique to Apple / iOS / iPhone whatever. Android Studio is the primary IDE for Android phones / tablets / devices, and it is every bit as powerful and complex as XCode. (And less buggy) There are block programming environments for Apple stuff (that cost money), and even App Inventor is being extended for iOS (not ready yet). So our use of block programming on the Android was simply a way to ease you into programming and is not platform specific.
 
 - Review, Lesson 7: Classes<BR>
 https://www.youtube.com/watch?v=fLOIkGZvYm8
@@ -53,11 +57,15 @@ print (newCar.color) //prints "scrap"
 
 - Lesson 8: Classes<BR>
 https://www.youtube.com/watch?v=Fbwd7i209Co
-<BR>Before you start this class, it is VERY IMPORTANT that you download your War Repo from github. Go to github.com, to your own account, and to your War repo. (created on [Day 4](Day-4), block 7, video Lesson 4). In that repo, on the <> code page, click on "Clone or download" and then "Open in XCode".
+<BR>Before you start this lesson, it is VERY IMPORTANT that you download your War Repo from github. Go to github.com, to your own account, and to your War repo. (created on [Day 4](Day-4), block 7, video Lesson 4). In that repo, on the <> code page, click on "Clone or download" and then "Open in XCode". If you have problems with this, stop and ask for assistance.
 
-In this lesson, you will use the UIViewController class as a base, to expand on so that you don't have to write all the code required to control the view. Instead, you will _extend_ the code Apple supplies, to do things in your application. More than that, you will expand on the code for each object you placed in the design.
+Classes can be "inherited" and extended. For example, we could extend the Car class to add properties and methods that are unique to trucks and make a new Truck class. 
 
-XCode makes it easy to access the Class for each object placed in the design, by dragging a line to the code window. You can also connect actions related to the objects into handlers in the code. See the video for exactly how to do that. The video also shows a lot of details on how to to solve issues and work around problems in XCode... it's not the most stable or bug free IDE in the world. 
+In this lesson, you will use the UIViewController class as a base, to expand on so that you don't have to write all the code required to control the view. Instead, you will _extend_ the code Apple supplies, to do things in your application by defining a new class called ViewController, which is of type UIViewController. 
+
+More than that, you will expand on the code for each object you placed in the design. Each image, label, button, etc... in your layout is a part of the overall UIKit class and we can reference them in our ViewController class with an IBOutlet, and we can provide event handlers for them with an IBAction.
+
+XCode makes it easy to access the each object placed in the design from your ViewController, by dragging a line to the code window. You can also connect actions related to the objects into handlers in the code. See the video for exactly how to do that. The video also shows a lot of details on how to to solve issues and work around problems in XCode... it's not the most stable or bug free IDE in the world. 
 
 But a lot of the advice applies to any IDE. For example, "only the first error message counts" and that's true for just about anything. Matching the _stupid_ curly braces, parentheses, is _critical_ and will be the bane of your programming career; it's great that XCode highlights the matching ones. Use that... Trust me, it's going to be important. 
 
@@ -65,4 +73,8 @@ Listen very carefully, and don't hesitate to stop and ask questions.
 
 - Lesson: 9: <BR>
 https://www.youtube.com/watch?v=B0jR0M3eghg
-<BR>
+<BR>Now we will actually start making our App work! We can add code that does things when an event, exposed via an IBAction, is triggered. Our code can manipulate the properties of any of the objects we placed in the storyboard and connected to the ViewController via an IBOutput. 
+
+The video also does a great job of demonstrating iterative programming: Take small steps and testing each one before continuing. This provides an opportunity for early failure, which is MUCH better than late failure. (why?) 
+
+
