@@ -57,7 +57,9 @@ https://www.youtube.com/watch?v=Fbwd7i209Co
 
 In this lesson, you will use the UIViewController class as a base, to expand on so that you don't have to write all the code required to control the view. Instead, you will _extend_ the code Apple supplies, to do things in your application. More than that, you will expand on the code for each object you placed in the design.
 
-XCode makes it easy to access the Class for each object placed in the design, by dragging a line to the code window. See the video for exactly how to do that. The video also shows a lot of details on how to to solve issues and work around problems in XCode... it's not the most stable or bug free IDE in the world. 
+XCode makes it easy to access the Class for each object placed in the design, by dragging a line to the code window. You can also connect actions related to the objects into handlers in the code. See the video for exactly how to do that. The video also shows a lot of details on how to to solve issues and work around problems in XCode... it's not the most stable or bug free IDE in the world. 
+
+But a lot of the advice applies to any IDE. For example, "only the first error message counts" and that's true for just about anything. Matching the _stupid_ curly braces, parentheses, is _critical_ and will be the bane of your programming career; it's great that XCode highlights the matching ones. Use that... Trust me, it's going to be important. 
 
 Listen very carefully, and don't hesitate to stop and ask questions. 
 
