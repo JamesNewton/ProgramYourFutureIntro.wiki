@@ -9,7 +9,9 @@ https://www.youtube.com/watch?v=fLOIkGZvYm8
 
 I like to think of Classes as descriptions of physical, real, objects. There is a rock class. A human class. A car class. It is the description of everything that makes a car a car; its methods (like "go", "stop", "crash", etc..), it's status or variables (like it's speed, position, direction, color), and it's properties or constants (like make, model, or shape). 
 
-It's important to understand that the description of an object (Class) is NOT the object. The car class explains what a car is... it isn't a car. The class is defined at compile time. To make a car, you have to "instantiate" (pronounced "in" "Stan" "tea" "ate") the car. Then, you can do things with the car at run time. For example:
+In computers we use Classes to make objects that are models of things that might or might not appear in the real world. We can make a class for a gun in a video game. Or we can make a class for the windows on the computer screen. In fact, the UIViewController class used in the next lesson is exactly that. 
+
+It's important to understand that the description of an object (Class) is NOT the object. A "car" class explains what a car is... it isn't a car. The class is defined at compile time. To make a car, you have to "instantiate" (pronounced "in" "Stan" "tea" "ate") the car into an object. Then, you can do things with the car object at run time. For example:
 
 ````
 import UIKit
@@ -51,7 +53,13 @@ print (newCar.color) //prints "scrap"
 
 - Lesson 8: Classes<BR>
 https://www.youtube.com/watch?v=Fbwd7i209Co
-<BR>Before you start this class, it is VERY IMPORTANT that you download your War Repo from github. Go to github.com, to your own account, and to your War repo. (created on [Day 4](Day-4), block 7, video Lesson 4). In that repo, on the <> code page, click on "Clone or download" and then "Open in XCode"
+<BR>Before you start this class, it is VERY IMPORTANT that you download your War Repo from github. Go to github.com, to your own account, and to your War repo. (created on [Day 4](Day-4), block 7, video Lesson 4). In that repo, on the <> code page, click on "Clone or download" and then "Open in XCode".
+
+In this lesson, you will use the UIViewController class as a base, to expand on so that you don't have to write all the code required to control the view. Instead, you will _extend_ the code Apple supplies, to do things in your application. More than that, you will expand on the code for each object you placed in the design.
+
+XCode makes it easy to access the Class for each object placed in the design, by dragging a line to the code window. See the video for exactly how to do that. The video also shows a lot of details on how to to solve issues and work around problems in XCode... it's not the most stable or bug free IDE in the world. 
+
+Listen very carefully, and don't hesitate to stop and ask questions. 
 
 - Lesson: 9: <BR>
 https://www.youtube.com/watch?v=B0jR0M3eghg
