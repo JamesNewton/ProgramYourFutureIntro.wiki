@@ -57,7 +57,13 @@ print (newCar.color) //prints "scrap"
 
 - Lesson 8: Classes<BR>
 https://www.youtube.com/watch?v=Fbwd7i209Co
-<BR>Before you start this lesson, it is VERY IMPORTANT that you download your War Repo from github. Go to github.com, to your own account, and to your War repo. (created on [Day 4](Day-4), block 7, video Lesson 4). In that repo, on the <> code page, click on "Clone or download" and then "Open in XCode". If you have problems with this, stop and ask for assistance.
+<BR>Before you start this lesson, it is VERY IMPORTANT that you download your War Repo from github. Go to github.com, to your own account, and to your War repo. (created on [Day 4](Day-4), block 7, video Lesson 4). In that repo, on the <> code page, click on "Clone or download" and then "Open in XCode". (Or in Chrome, use Download ZIP) If you have problems with this, stop and ask for assistance.
+
+_Note: For whatever reason, my repo for war doesn't seem to work. the one from Nathan:<BR>
+https://github.com/SummerFlu/War
+<BR>does seem to work, so if you can't get yours to download, try his. I've also copied his repo to<BR>
+https://github.com/JamesNewton/War-1
+<BR> so if he leaves github, it will still be accessible._
 
 Classes can be "inherited" and extended. For example, we could extend the Car class to add properties and methods that are unique to trucks and make a new Truck class. 
 
