@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=B0jR0M3eghg
 https://www.youtube.com/watch?v=5_xQg7wWFXw 
 
 For students who have finished the app and feel they have a good understanding of everything involved:
-- Extend the War app to actually play a correct game of War. e.g. There should be a reset button to start a new game. 
+- Extend the War app to actually play a correct game of War. e.g. There should be a reset button to start a new game, and there should only be a certain number of cards dealt to find the winner. Why is the human hitting the button to deal for the CPU?
 - Clone your project and modify it to play a different card game. 
 
 ## Break: 2:30pm to 3pm
