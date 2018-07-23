@@ -32,8 +32,8 @@ See also:
 - https://itunes.apple.com/us/app/pop-prototyping-on-paper/id555647796?mt=8 An app for prototyping apps from pictures. E.g. draw a picture, link parts of it to other pictures, to get an idea of what the finished app will looks like.
 
 For WebDev
-- https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
 - https://www.udacity.com/course/javascript-and-the-dom--ud117 Javascript and Web page Document interaction
+- https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
 - http://techref.massmind.org/techref/language/html/HTML5webapps.htm Building Apps that remain in the device even when not connected to the internet. Just like a regular app.
 - https://hackernoon.com/building-ar-vr-with-javascript-and-html-28acd1da0371 Building AR and VR apps with HTML
 - https://girliemac.com/presentation-slides/html5-mobile-approach/deviceAPIs.html Access to device hardware from html5 mobile apps
