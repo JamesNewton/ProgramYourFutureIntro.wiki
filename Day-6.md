@@ -1,0 +1,28 @@
+## Block 11: Finishing up with iOS 1pm to 2:30pm
+
+Start by downloading or "opening in Xcode" your saved "War" repo from your own GitHub account.
+
+For any students who have not finished the app, or are struggling with the concepts of programming that were introduced, please ask for help, and work to complete the project. 
+- Confused about variables? You might find [this Q&A](https://github.com/JamesNewton/ProgramYourFutureIntro/issues/23) useful. 
+- Confused about functions? See [this issue](https://github.com/JamesNewton/ProgramYourFutureIntro/issues/25)
+
+Here are the videos to take you from the code in github to the finished app:
+- Lesson 8: Classes
+https://www.youtube.com/watch?v=Fbwd7i209Co 
+- Lesson: 9: Handling Events
+https://www.youtube.com/watch?v=B0jR0M3eghg 
+- Lesson: 10: Finishing up the game.
+https://www.youtube.com/watch?v=5_xQg7wWFXw 
+
+For students who have finished the app and feel they have a good understanding of everything involved:
+- Extend the War app to actually play a correct game of War. e.g. There should be a reset button to start a new game. 
+- Clone your project and modify it to play a different card game. 
+
+## Break: 2:30pm to 3pm
+
+## Block 12: HTML5 WebDev intro 3pm to 4:30pm
+
+We will start with this presentation, which will explain the basics of HTML and raw Javascript as well as get your first website up and running on GitHub<BR>
+https://docs.google.com/presentation/d/1Fp2euqroxrg8jR-QHm89u3vK95yYsduTGPYL2TKhSH0/edit?usp=sharing
+
+_Should we do it together or have each student work individually?_
