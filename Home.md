@@ -15,9 +15,11 @@ Note: On Android 4.2 and newer, Developer options is hidden by default. To make 
 
 ## Section 2: iOS app development with XCode
 
-[Day 4](Day-4) XCode, Swift playground.
+[Day 4](Day-4) XCode app layout, Swift playground.
 
-[Day 5](Day-5) is in development and subject to change.
+[Day 5](Day-5) XCode programming, functions, classes, events, action handlers and a War game
+
+[Day 6](Day-6) is in development and subject to change.
 
 ## Section 3: HTML5 / Web Dev
 
