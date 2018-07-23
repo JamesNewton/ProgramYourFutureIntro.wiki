@@ -1,4 +1,4 @@
-
+## Block 9: Review 1pm to 2:30
 Because we had so much to do, only one student actually finished all the lessons from last week. I hope most of you have made up the bulk of the lessons at home or during the Wednesday Makeup session at 4pm, same location. Today we will review the last subject but we don't have time to re-watch that video (you can re-watch it before class or on the break).
 
 This is serious programming, and you should be struggling to keep up. That's normal. Ask questions, and be sure you understand it. It's just going to get more complex, so be sure you are on it.
@@ -77,6 +77,9 @@ But a lot of the advice applies to any IDE. For example, "only the first error m
 
 Listen very carefully, and don't hesitate to stop and ask questions. 
 
+## Break: 2:30pm to 3pm
+
+## Block 10: Actions and event handlers 3pm to 4:30pm
 - Lesson: 9: Handling Events<BR>
 https://www.youtube.com/watch?v=B0jR0M3eghg
 <BR>Now we will actually start making our App work! We can add code that does things when an event, exposed via an IBAction, is triggered. Our code can manipulate the properties of any of the objects we placed in the storyboard and connected to the ViewController via an IBOutput. 
