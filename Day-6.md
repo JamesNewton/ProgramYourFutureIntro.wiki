@@ -26,3 +26,12 @@ We will start with this presentation, which will explain the basics of HTML and 
 https://docs.google.com/presentation/d/1Fp2euqroxrg8jR-QHm89u3vK95yYsduTGPYL2TKhSH0/edit?usp=sharing
 
 _Should we do it together or have each student work individually?_
+
+The next two parts are going to be done on the Udacity site. Hopefully you will be able to quickly sign up for an account there:<BR>
+https://auth.udacity.com/sign-up?next=https://classroom.udacity.com/authenticated
+
+The Document Object Model or DOM is critical to active HTML5 web development. It's how the scripts update the web page that the user sees. The web page is the Document. It's made up of Objects which Model the things the user sees. The script instantiates, manipulates, and handles events from those objects. <BR>
+https://www.udacity.com/course/javascript-and-the-dom--ud117 Javascript and Web page Document interaction
+
+If you finish that one, let me know before going on to the next part:<BR>
+https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
