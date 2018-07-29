@@ -18,6 +18,9 @@ For students who have finished the app and feel they have a good understanding o
 - Extend the War app to actually play a correct game of War. e.g. There should be a reset button to start a new game, and there should only be a certain number of cards dealt to find the winner. Why is the human hitting the button to deal for the CPU?
 - Clone your project and modify it to play a different card game. 
 
+If you are done with everything and want to skip ahead, you can try this out:
+https://www.codecademy.com/learn/learn-html
+
 ## Break: 2:30pm to 3pm
 
 ## Block 12: HTML5 WebDev intro 3pm to 4:30pm
