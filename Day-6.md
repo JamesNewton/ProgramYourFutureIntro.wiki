@@ -27,7 +27,11 @@ https://docs.google.com/presentation/d/1Fp2euqroxrg8jR-QHm89u3vK95yYsduTGPYL2TKh
 
 _Should we do it together or have each student work individually?_
 
-The next two parts are going to be done on the Udacity site. The advantage of using Udacity is that you can show others you have completed those classes, and they can be used to get a "NanoDegree" (prices are around a grand, a fraction of the cost of a regular university education) which they claim will help you get a job. But more importantly, it encourages you to take notes and develop sample projects on your GitHub which WILL help to land you a job. Hopefully you will be able to quickly sign up for an account there:<BR>
+Next we are going to learn CSS on Code Academy. This is a great site where you can learn by actually doing. Hopefully you can sign up quickly. Use Chrome:<BR>
+https://www.codecademy.com/learn/learn-css
+<BR>There aren't any real notes for this as they've done a very good job with the class. 
+
+The next two parts are going to be done on the Udacity site. Udacity isn't perfect, but the advantage of using Udacity is that you can show others you have completed those classes, and they can be used to get a "NanoDegree" (prices are around a grand, a fraction of the cost of a regular university education) which they claim will help you get a job. But more importantly, it encourages you to take notes and develop sample projects on your GitHub which WILL help to land you a job. Hopefully you will be able to quickly sign up for an account there:<BR>
 https://auth.udacity.com/sign-up?next=https://classroom.udacity.com/authenticated
 
 The Document Object Model or DOM is critical to active HTML5 web development. It's how the scripts update the web page that the user sees. The web page is the Document. It's made up of Objects which Model the things the user sees. The script instantiates, manipulates, and handles events from those objects. use Chrome:<BR>
