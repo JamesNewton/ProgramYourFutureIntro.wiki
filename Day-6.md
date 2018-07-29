@@ -25,11 +25,13 @@ For students who have finished the app and feel they have a good understanding o
 We will start with this presentation, which will explain the basics of HTML and raw Javascript as well as get your first website up and running on GitHub<BR>
 https://docs.google.com/presentation/d/1Fp2euqroxrg8jR-QHm89u3vK95yYsduTGPYL2TKhSH0/edit?usp=sharing
 
-_Should we do it together or have each student work individually?_
+_Should we do it together or have each student work individually? Let's try it together, just to change things up. I want you to be used to many different styles of teaching before you go to college._
+
+Be sure to notice how HTML is NOT case sensitive (`<html>` or `<HTML>` or `<hTmL>` are all fine) but JavaScript is totally case sensitive: `document.write("Hello World")` works, but `document.Write`, or `Document.Write`, or any other combination will fail. Wait till you get to `document.getElementById`. The rule is: "Start lowercase, then use a single uppercase letter, but no space, at the start of each word in the name of the command."
 
 Next we are going to learn CSS on Code Academy. This is a great site where you can learn by actually doing. Hopefully you can sign up quickly. Use Chrome:<BR>
 https://www.codecademy.com/learn/learn-css
-<BR>There aren't any real notes for this as they've done a very good job with the class. 
+<BR>There aren't any real notes for this as they've done a very good job with the class. We should only need to complete the intro part, there shouldn't be a need to go on to the "CSS Visual Rules" section, but if you have time, you can learn a lot from it. 
 
 The next two parts are going to be done on the Udacity site. Udacity isn't perfect, but the advantage of using Udacity is that you can show others you have completed those classes, and they can be used to get a "NanoDegree" (prices are around a grand, a fraction of the cost of a regular university education) which they claim will help you get a job. But more importantly, it encourages you to take notes and develop sample projects on your GitHub which WILL help to land you a job. Hopefully you will be able to quickly sign up for an account there:<BR>
 https://auth.udacity.com/sign-up?next=https://classroom.udacity.com/authenticated
