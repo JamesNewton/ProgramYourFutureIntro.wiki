@@ -36,7 +36,7 @@ https://www.udacity.com/course/javascript-and-the-dom--ud117 Javascript and Web 
 <BR>1. The intro video is pretty stupid, you might want to just skip to the end of it. 
 <BR>2. On each lesson, after the video, scroll down and read the page / answer the questions / or do what they ask. 
 <BR>3. The first question they ask is stupid as a box of rocks. var is the only way to declare a variable, but they keep saying "try again" when you select that. Don't worry about it, just go on. 
-<BR>4. When he says "open the console" you can do that in chrome by clicking the three vertical dots in the upper right corner, then select "More Tools" and then "Developer Tools"
+<BR>4. When he says "open the console" you can do that in chrome by clicking the three vertical dots in the upper right corner, then select "More Tools" and then "Developer Tools". You can then select "Console" in the tabs of the new window. You can make that window a separate window by clicking it's own three vertical dot menu and selecting, the first icon next to "Dock side", the one that looks like two windows with one over the other. Then you can arrange it elsewhere.
 
 If you finish that one, let me know before going on to the next part:<BR>
 https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
