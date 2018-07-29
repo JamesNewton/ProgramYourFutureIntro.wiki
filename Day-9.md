@@ -10,6 +10,20 @@ On this last day, Student Presentations will take place in the computer lab and 
 - Why do you want to be a part of this program (the Program Your Future certificate program)
 - By participating in this program, what community or world problem do you hope to solve
 - Any other information we should know about you
+- What problem you want to solve, why, and how you think you can solve it.
+
+They will be looking to see if:
+- The purpose of your app was clearly communicated.
+- Was your presentation organized and easy to follow.
+- Did you exhibit a good understanding of the topic of the problem.
+- Were you well prepared.
+- Did you speak clearly and effectively.
+- Could you respond effectively to audience questions / comments.
+- Did your presentation engage the audience.
+
+Here are some resource for giving a good presentation:
+- https://www.youtube.com/watch?v=MnIPpUiTcRc
+- https://www.wikihow.com/Give-a-Presentation
 
 ## Block 18 "The Pitch" 2pm to 4pm
 Student presentations.
