@@ -11,6 +11,7 @@ On this last day, Student Presentations will take place in the computer lab and 
 - By participating in this program, what community or world problem do you hope to solve
 - Any other information we should know about you
 - What problem you want to solve, why, and how you think you can solve it.
+- What platform you will use (Android, iOS, Web) and why.
 
 They will be looking to see if:
 - The purpose of your app was clearly communicated.
@@ -20,6 +21,9 @@ They will be looking to see if:
 - Did you speak clearly and effectively.
 - Could you respond effectively to audience questions / comments.
 - Did your presentation engage the audience.
+- What problem you want to solve.
+- How you think you can solve it.
+- What platform you want to use and why.
 
 Here are some resource for giving a good presentation:
 - https://www.youtube.com/watch?v=MnIPpUiTcRc
