@@ -5,9 +5,13 @@ https://docs.google.com/presentation/d/1Fp2euqroxrg8jR-QHm89u3vK95yYsduTGPYL2TKh
 
 Please note that every opening tag needs a matching closing tag. E.g. You opening `<html>` needs a closing `</html>` tag, and that tag must be at the end of the file. And those tags have to match. E.g. you can't have `<html>` and `<body>` and then have `</html>` before `</body>`. If things aren't rendering as expected, or parts are missing, check to make sure you have matching tags. 
 
+## Break: 2:30 - 3pm
+
+## Block 14: CSS 3pm - 4:30pm
 Next we are going to learn CSS on Code Academy. This is a great site where you can learn by actually doing. Hopefully you can sign up quickly. Use Chrome:<BR>
 https://www.codecademy.com/learn/learn-css
 <BR>There aren't any real notes for this as they've done a very good job with the class. We should only need to complete the intro part, there shouldn't be a need to go on to the "CSS Visual Rules" section, but if you have time, you can learn a lot from it. 
+
 
 The next two parts are going to be done on the Udacity site. Udacity isn't perfect, but the advantage of using Udacity is that you can show others you have completed those classes, and they can be used to get a "NanoDegree" (prices are around a grand, a fraction of the cost of a regular university education) which they claim will help you get a job. But more importantly, it encourages you to take notes and develop sample projects on your GitHub which WILL help to land you a job. Hopefully you will be able to quickly sign up for an account there:<BR>
 https://auth.udacity.com/sign-up?next=https://classroom.udacity.com/authenticated
