@@ -1,4 +1,4 @@
-## Block the Document Object Model
+## Block 15: 1 to 2:30 pm "the Document Object Model"
 
 The next two parts are going to be done on the Udacity site. Udacity isn't perfect, but the advantage of using Udacity is that you can show others you have completed those classes, and they can be used to get a "NanoDegree" (prices are around a grand, a fraction of the cost of a regular university education) which they claim will help you get a job. But more importantly, it encourages you to take notes and develop sample projects on your GitHub which WILL help to land you a job. Hopefully you will be able to quickly sign up for an account there:<BR>
 https://auth.udacity.com/sign-up?next=https://classroom.udacity.com/authenticated
@@ -15,7 +15,7 @@ https://www.udacity.com/course/javascript-and-the-dom--ud117 Javascript and Web 
 
 ## Break 2:30 to 3pm
 
-## Block 3 to 4:30pm The Canvas
+## Block 16: 3 to 4:30pm The Canvas
 The Canvas is probably the most important modern addition to HTML. It allows the screen to be directly controlled with graphics from JavaScript:<BR>
 https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
 
