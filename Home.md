@@ -27,7 +27,7 @@ Note: On Android 4.2 and newer, Developer options is hidden by default. To make 
 
 [Day 7, Block 12 and 13](Day-7) HTML / CSS
 
-[Day 8, Block 14 and 15](Day-8) Javascript / Document Object Model
+[Day 8, Block 14 and 15](Day-8) Document Object Model / Canvas
 
 ## Section 4: Presentations, Conclusion
 
