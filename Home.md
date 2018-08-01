@@ -15,15 +15,19 @@ Note: On Android 4.2 and newer, Developer options is hidden by default. To make 
 
 ## Section 2: iOS app development with XCode
 
-[Day 4](Day-4) XCode app layout, Swift playground.
+[Day 4, Blocks 6 and 7](Day-4) XCode app layout, Swift playground.
 
-[Day 5](Day-5) XCode programming, functions, classes, events, action handlers and a War game
+[Day 5, Blocks 8 and 9](Day-5) XCode programming, functions, classes, events, action handlers and a War game
 
-[Day 6](Day-6) is in development and subject to change.
+[Day 6, Block 10](Day-6) Finishing up the War game
 
 ## Section 3: HTML5 / Web Dev
 
-In work
+[Day 6, Block 11](Day-6) Starting HTML5 / Web Dev
+
+[Day 7, Block 12 and 13](Day-7) HTML / CSS
+
+[Day 8, Block 14 and 15](Day-8) Javascript / Document Object Model
 
 ## Section 4: Presentations, Conclusion
 
