@@ -45,3 +45,4 @@ For WebDev
 - https://girliemac.com/presentation-slides/html5-mobile-approach/deviceAPIs.html Access to device hardware from html5 mobile apps
 - http://jsfiddle.net/codeandcircuit/6uoyvfs3/ Sample snake game in JSFiddle, a great tool for testing ideas.
 - https://codesandbox.io/s/m3n33jpy18 Sample GO game in an online IDE demonstrating [React](https://reactjs.org/)
+- https://github.com/mparedes3/NotesForProgramYourFuture/wiki/Notes Excellent set of notes on this class.
