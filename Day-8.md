@@ -34,6 +34,9 @@ https://www.udacity.com/course/javascript-and-the-dom--ud117 Javascript and Web 
 ## Block 15: 3 to 4:30pm The Canvas
 The Canvas is probably the most important modern addition to HTML. It allows the screen to be directly controlled with graphics from JavaScript:<BR>
 https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
+<BR>Note:
+<BR>1. On that first quiz, you don't really have to go post a meme, but it's a good way to get started on the forum if you intend to really stay with Udacity and get a nano-degree or whatever. Just check the box and move on.
+<BR>2. Some of the examples they show would be fun to put into your webpage repo on github. See what you can do with them, especially after class during the week.
 
 The canvas object models an area of the browser window as a direct graphics interface, allowing you to exactly position text, lines, shapes, pictures, etc... and do animation, respond to events (clicks, mouse movements, etc...), and save, restore, and replace the final image as seen on the screen. 
 
