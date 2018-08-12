@@ -38,4 +38,6 @@ https://ucsdextension.co1.qualtrics.com/jfe/form/SV_54tvnx9bMBgGgol
 https://extension.ucsd.edu/program-your-future
 
 ## Conclusion: 4pm to 4:30pm
-Resources for continued education, thank you and goodbye.
+Going forward, I would love to see some of you subscribe to this repo (click the "Star" at the top of the page) and then if other students follow it in the future, you would see issues they raise, and possibly be able to help. 
+
+Here are some resources for continued education, thank you and goodbye.
