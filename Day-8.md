@@ -3,7 +3,23 @@
 The next two parts are going to be done on the Udacity site. Udacity isn't perfect, but the advantage of using Udacity is that you can show others you have completed those classes, and they can be used to get a "NanoDegree" (prices are around a grand, a fraction of the cost of a regular university education) which they claim will help you get a job. But more importantly, it encourages you to take notes and develop sample projects on your GitHub which WILL help to land you a job. Hopefully you will be able to quickly sign up for an account there:<BR>
 https://auth.udacity.com/sign-up?next=https://classroom.udacity.com/authenticated
 
-The Document Object Model or DOM is critical to active HTML5 web development. It's how the scripts update the web page that the user sees. The web page is the Document. It's made up of Objects which Model the things the user sees. The DOM is a Model of the Objects in the Document. The script instantiates, manipulates, and handles events from those objects. 
+The Document Object Model or DOM is critical to active HTML5 web development. It's how the scripts update the web page that the user sees. The web page is the Document. It's made up of Objects which Model the things the user sees. The DOM is a Model of the Objects in the Document. The script instantiates, manipulates, and handles events from those objects. So a .html (or .htm) document like this:
+
+````
+<!DOCTYPE html>
+<html>
+<head><title>My title</title></head>
+<body>
+<a href="something.html">My link</a>
+<h1>My header</h1>
+</body>
+</html>
+````
+Is translated by the browser into a document object model like this:
+
+<img src="https://www.w3schools.com/js/pic_htmltree.gif">
+
+Notice how the hierarchy, the arrangement of the objects matches their order and nesting in the document. Each object models the tag it's associated with. Some tags surround text, which become properties of the object. Some tags have attributes (href) which are also properties. Not shown in this example, but each object also has methods, functions that can be called to make things happen. These can manipulate the objects to change attributes (style, text, links, etc...) and also to add new objects into the model. 
 
 Start the lesson in the Chrome browser:<BR>
 https://www.udacity.com/course/javascript-and-the-dom--ud117 Javascript and Web page Document interaction
@@ -19,5 +35,10 @@ https://www.udacity.com/course/javascript-and-the-dom--ud117 Javascript and Web 
 The Canvas is probably the most important modern addition to HTML. It allows the screen to be directly controlled with graphics from JavaScript:<BR>
 https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
 
+The canvas object models an area of the browser window as a direct graphics interface, allowing you to exactly position text, lines, shapes, pictures, etc... and do animation, respond to events (clicks, mouse movements, etc...), and save, restore, and replace the final image as seen on the screen. 
+
+For some stunning examples of what you can do in a browser with canvas, and other things, check out<BR>
+https://experiments.withgoogle.com/collection/chrome
+<BR>Note: Many of these are extremely complex and will bring even a slightly older computer, and your internet connection, to it's knees. 
 
 I'd like to know if you like Udacity or CodeAcademy better.
