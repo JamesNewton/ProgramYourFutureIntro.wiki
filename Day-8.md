@@ -39,6 +39,9 @@ The canvas object models an area of the browser window as a direct graphics inte
 
 For some stunning examples of what you can do in a browser with canvas, and other things, check out<BR>
 https://experiments.withgoogle.com/collection/chrome
-<BR>Note: Many of these are extremely complex and will bring even a slightly older computer, and your internet connection, to it's knees. 
+<BR>Note: Many of these are extremely complex and will bring even a slightly older computer, and your internet connection, to it's knees. Some favorites:
+- https://dood.al/pinktrombone/ control a mouth and hear what sound different movements make.
+- https://www.airtightinteractive.com/demos/ribbons/ just fun to watch
+- https://someuser-321.github.io/TreeGenerator/TreeD.html procedural generation of trees
 
 I'd like to know if you like Udacity or CodeAcademy better.
