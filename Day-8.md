@@ -36,7 +36,9 @@ The Canvas is probably the most important modern addition to HTML. It allows the
 https://www.udacity.com/course/html5-canvas--ud292 The HTML5 Canvas
 <BR>Note:
 <BR>1. On that first quiz, you don't really have to go post a meme, but it's a good way to get started on the forum if you intend to really stay with Udacity and get a nano-degree or whatever. Just check the box and move on.
-<BR>2. Some of the examples they show would be fun to put into your webpage repo on github. See what you can do with them, especially after class during the week.
+<BR>2. Some of the examples they show would be fun to put into your webpage repo on github. See what you can do with them, especially after class during the week. If you can, that will avoid the issue with saving back the images they mention in Lesson 1, section 9. Skip section 10 for now. It's fun to try when you have time, but either using your github page or just moving on is better for the time we have.
+<BR>3. The workspace they setup for you isn't retained. If you do something fun in it, you might want to copy the code out to your own github page. 
+
 
 The canvas object models an area of the browser window as a direct graphics interface, allowing you to exactly position text, lines, shapes, pictures, etc... and do animation, respond to events (clicks, mouse movements, etc...), and save, restore, and replace the final image as seen on the screen. 
 
