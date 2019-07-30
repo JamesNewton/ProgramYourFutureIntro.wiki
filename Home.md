@@ -11,23 +11,23 @@ Note: On Android 4.2 and newer, Developer options is hidden by default. To make 
 
 [Day 2, Blocks 3 and 4](Day-2) Canvas, drawing, sprites, animation and games
 
-[Day 3, Blocks 4 and 5](Day-3) Texting, persistence, for each, DBs
+[Day 3, Blocks 5 and 6](Day-3) Texting, persistence, for each, DBs
 
 ## Section 2: iOS app development with XCode
 
-[Day 4, Blocks 6 and 7](Day-4) XCode app layout, Swift playground.
+[Day 4, Blocks 7 and 8](Day-4) XCode app layout, Swift playground.
 
-[Day 5, Blocks 8 and 9](Day-5) XCode programming, functions, classes, events, action handlers and a War game
+[Day 5, Blocks 9 and 10](Day-5) XCode programming, functions, classes, events, action handlers and a War game
 
-[Day 6, Block 10](Day-6) Finishing up the War game
+[Day 6, Block 11](Day-6) Finishing up the War game
 
 ## Section 3: HTML5 / Web Dev
 
-[Day 6, Block 11](Day-6) Starting HTML5 / Web Dev
+[Day 6, Block 12](Day-6) Starting HTML5 / Web Dev
 
-[Day 7, Block 12 and 13](Day-7) HTML / CSS
+[Day 7, Block 13 and 14](Day-7) HTML / CSS
 
-[Day 8, Block 14 and 15](Day-8) Document Object Model / Canvas
+[Day 8, Block 15 and 16](Day-8) Document Object Model / Canvas
 
 ## Section 4: Presentations, Conclusion
 
