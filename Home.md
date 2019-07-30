@@ -23,7 +23,7 @@ Note: On Android 4.2 and newer, Developer options is hidden by default. To make 
 
 ## Section 3: HTML5 / Web Dev
 
-[Day 6, Block 12](Day-6) Starting HTML5 / Web Dev
+[Day 6, Block 12](Day-6#block-12-html5-webdev-intro-3pm-to-430pm) Starting HTML5 / Web Dev
 
 [Day 7, Block 13 and 14](Day-7) HTML / CSS
 
